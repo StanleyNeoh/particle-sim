@@ -44,19 +44,25 @@ int main(int argc, char* argv[]) {
             p.loc.y += p.vel.y;
         }
 
-        // Collision resolution
-        for (int pi = 0; pi < num_p; pi++) {
-            Particle& p = particles[pi];
-            if (is_wall_collision(p.loc, p.vel, square_size, radius)) {
-                resolve_wall_collision(p.loc, p.vel, square_size, radius);
+        bool had_unresolved = true;
+        while (had_unresolved) {
+            had_unresolved = false;
+            // Collision resolution
+            for (int pi = 0; pi < num_p; pi++) {
+                Particle& p = particles[pi];
+                if (is_wall_collision(p.loc, p.vel, square_size, radius)) {
+                    resolve_wall_collision(p.loc, p.vel, square_size, radius);
+                    had_unresolved = true;
+                }
             }
-        }
-        for (int pi = 0; pi < num_p; pi++) {
-            Particle& p1 = particles[pi];
-            for (int pj = pi + 1; pj < num_p; pj++) {
-                Particle& p2 = particles[pj];
-                if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
-                    resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
+            for (int pi = 0; pi < num_p; pi++) {
+                Particle& p1 = particles[pi];
+                for (int pj = pi + 1; pj < num_p; pj++) {
+                    Particle& p2 = particles[pj];
+                    if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
+                        resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
+                        had_unresolved = true;
+                    }
                 }
             }
         }
