@@ -1,0 +1,36 @@
+We are running on soctf-pdc-013.d1.comp.nus.edu.sg
+Job started at Sat Sep 21 11:33:23 PM +08 2024
+Arguments to srun: ./sim ./tests/small/random70.in 5
+<INPUT_PATH>: ./tests/small/random70.in
+<NUM_THREADS>: 5
+Number of particles: 1000
+Square size: 70
+Radius: 1
+Number of steps: 100
+Initializing simulation validator.
+Initialized simulation validator.
+Size: 1000 VS 990
+Found 0x56470e1e5088 ptr in 1? 0
+Found 0x56470e1eaf88 ptr in 3? 0
+Found 0x56470e1eb348 ptr in 2? 1
+Found 0x56470e1eb370 ptr in 3? 0
+Found 0x56470e1eb3e8 ptr in 2? 1
+Found 0x56470e1e78b0 ptr in 2? 1
+Found 0x56470e1e9890 ptr in 2? 0
+Found 0x56470e1e5ce0 ptr in 3? 0
+Found 0x56470e1e9e30 ptr in 1? 1
+Found 0x56470e1e82b0 ptr in 2? 0
+Found 0x56470e1ea178 ptr in 1? 0
+Found 0x56470e1ebe38 ptr in 1? 1
+Found 0x56470e1e8530 ptr in 3? 0
+Found 0x56470e1e6730 ptr in 0? 1
+Found 0x56470e1e8788 ptr in 2? 0
+Found 0x56470e1e8ad0 ptr in 2? 1
+Found 0x56470e1e8b20 ptr in 1? 1
+Found 0x56470e1e8da0 ptr in 0? 0
+Found 0x56470e1e4e08 ptr in 3? 1
+Found 0x56470e1ecc48 ptr in 1? 1
+Size: 1003 VS 634
+sim: sim.cc:177: int main(int, char**): Assertion `cols.size() == n_particles' failed.
+srun: error: soctf-pdc-013: task 0: Aborted (core dumped)
+Job ended at Sat Sep 21 11:33:23 PM +08 2024

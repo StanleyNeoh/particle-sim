@@ -1,0 +1,5098 @@
+We are running on soctf-pdc-013.d1.comp.nus.edu.sg
+Job started at Sun Sep 22 12:02:53 AM +08 2024
+Arguments to srun: ./sim ./tests/small/random70.in 5
+<INPUT_PATH>: ./tests/small/random70.in
+<NUM_THREADS>: 5
+Number of particles: 1000
+Square size: 70
+Radius: 1
+Number of steps: 100
+Initializing simulation validator.
+Initialized simulation validator.
+Before Size: 0
+Inserting ptr 0x56167740a0d0
+Inserting ptr 0x56167740fe90
+Inserting ptr 0x56167740df50
+add 3: Waiting for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+add 0: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740c010
+add 1: Waiting for lock 1 and lookup
+Inserting ptr 0x561677411dd0
+add 2: Waiting for lock 2 and lookup
+add 4: Waiting for lock 0 and lookup
+add 0: Got for lock 4 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x56167740feb8
+add 0: Released for lock 4 and lookup
+add 3: Waiting for lock 4 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x56167740a0f8
+add 0: Waiting for lock 4 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740df78
+add 2: Waiting for lock 3 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677411df8
+add 4: Waiting for lock 3 and lookup
+add 3: Got for lock 4 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x56167740df78
+add 1: Got for lock 1 and lookup
+add 2: Waiting for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740dfa0
+add 2: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740fee0
+add 3: Waiting for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740c038
+add 1: Waiting for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677411e20
+add 4: Waiting for lock 2 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740a120
+add 0: Waiting for lock 4 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x56167740c060
+add 1: Waiting for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x56167740dfc8
+add 2: Waiting for lock 3 and lookup
+add 0: Released for lock 4 and lookup
+Inserting ptr 0x56167740a148
+add 0: Waiting for lock 1 and lookup
+add 4: Got for lock 2 and lookup
+add 2: Got for lock 3 and lookup
+add 4: Released for lock 2 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740dfc8
+add 2: Waiting for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+add 1: Got for lock 1 and lookup
+add 2: Released for lock 3 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x561677411e48
+add 4: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740dff0
+add 2: Waiting for lock 4 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740e018
+add 0: Got for lock 1 and lookup
+add 2: Waiting for lock 3 and lookup
+add 3: Released for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740ff08
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740a170
+add 3: Waiting for lock 2 and lookup
+add 0: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740c060
+add 4: Released for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677411e70
+add 4: Waiting for lock 1 and lookup
+add 0: Released for lock 2 and lookup
+add 2: Got for lock 3 and lookup
+add 1: Waiting for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 2: Released for lock 3 and lookup
+add 3: Got for lock 2 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740a198
+Inserting ptr 0x56167740e040
+add 2: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740c088
+add 1: Waiting for lock 0 and lookup
+add 3: Released for lock 2 and lookup
+add 0: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740ff30
+add 3: Waiting for lock 2 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x561677411e98
+add 4: Waiting for lock 0 and lookup
+add 2: Released for lock 1 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740e068
+add 2: Waiting for lock 4 and lookup
+add 1: Released for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740c088
+add 1: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740c0b0
+add 1: Waiting for lock 2 and lookup
+add 4: Released for lock 0 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x56167740a1c0
+add 2: Got for lock 4 and lookup
+add 0: Waiting for lock 0 and lookup
+Inserting ptr 0x561677411ec0
+add 3: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+add 2: Released for lock 4 and lookup
+add 4: Waiting for lock 0 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x56167740ff58
+add 3: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 1: Released for lock 2 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x56167740e090
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x56167740a1e8
+add 0: Waiting for lock 0 and lookup
+add 2: Waiting for lock 1 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x561677411ec0
+Inserting ptr 0x56167740ff58
+Inserting ptr 0x56167740c0b0
+add 3: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x56167740ff80
+add 3: Waiting for lock 2 and lookup
+add 4: Waiting for lock 0 and lookup
+add 1: Waiting for lock 2 and lookup
+add 4: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 2: Got for lock 1 and lookup
+add 4: Released for lock 0 and lookup
+add 1: Got for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x561677411ee8
+add 1: Released for lock 2 and lookup
+add 4: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740a210
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740e0b8
+add 2: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740c0d8
+add 3: Released for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740ffa8
+add 3: Waiting for lock 0 and lookup
+add 1: Waiting for lock 4 and lookup
+add 4: Released for lock 3 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x561677411f10
+add 4: Waiting for lock 2 and lookup
+add 0: Released for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x56167740a238
+add 0: Waiting for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740e0b8
+add 2: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740e0e0
+add 2: Waiting for lock 4 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x561677411f10
+add 4: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740ffd0
+add 3: Waiting for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x56167740a260
+add 0: Waiting for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x561677411f38
+add 4: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740e108
+Inserting ptr 0x56167740c100
+add 3: Released for lock 3 and lookup
+add 2: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740fff8
+add 4: Got for lock 4 and lookup
+add 1: Waiting for lock 0 and lookup
+add 3: Waiting for lock 3 and lookup
+add 4: Released for lock 4 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740c128
+Inserting ptr 0x561677411f60
+add 0: Got for lock 1 and lookup
+add 1: Waiting for lock 0 and lookup
+add 2: Got for lock 1 and lookup
+add 4: Waiting for lock 4 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740a288
+add 0: Waiting for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740e108
+add 2: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740e130
+add 2: Waiting for lock 2 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740c128
+add 1: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 3: Got for lock 3 and lookup
+add 1: Released for lock 0 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x56167740c150
+add 1: Waiting for lock 1 and lookup
+Inserting ptr 0x561677410020
+add 3: Waiting for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740e130
+add 2: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Got for lock 4 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740e158
+add 2: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740a2b0
+add 0: Waiting for lock 1 and lookup
+add 4: Released for lock 4 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x561677411f88
+add 1: Got for lock 1 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x561677410048
+add 2: Got for lock 4 and lookup
+add 1: Released for lock 1 and lookup
+add 4: Waiting for lock 4 and lookup
+add 3: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740c178
+add 0: Got for lock 1 and lookup
+add 1: Waiting for lock 1 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740e180
+add 2: Waiting for lock 4 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740a2d8
+add 0: Waiting for lock 1 and lookup
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x561677411f88
+add 4: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 3: Got for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677411fb0
+add 4: Waiting for lock 4 and lookup
+add 3: Released for lock 0 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x561677410070
+add 3: Waiting for lock 4 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740c1a0
+add 1: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x56167740a300
+add 0: Waiting for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x56167740e1a8
+add 2: Waiting for lock 0 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740c1a0
+add 1: Waiting for lock 1 and lookup
+add 4: Got for lock 4 and lookup
+add 1: Got for lock 1 and lookup
+add 4: Released for lock 4 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x561677411fd8
+add 4: Waiting for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+add 1: Released for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740e1d0
+add 2: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740c1c8
+add 1: Waiting for lock 2 and lookup
+add 3: Released for lock 4 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x561677410098
+add 3: Waiting for lock 3 and lookup
+add 2: Released for lock 1 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740e1f8
+add 2: Waiting for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x561677411fd8
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 0: Released for lock 4 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x56167740a328
+add 2: Released for lock 0 and lookup
+add 3: Got for lock 3 and lookup
+add 0: Waiting for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x561677412000
+Inserting ptr 0x56167740e220
+add 2: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740c1f0
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 1: Waiting for lock 3 and lookup
+add 2: Got for lock 2 and lookup
+add 3: Released for lock 3 and lookup
+add 4: Waiting for lock 3 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x5616774100c0
+Inserting ptr 0x56167740e248
+add 1: Got for lock 3 and lookup
+add 3: Waiting for lock 2 and lookup
+add 2: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740a350
+add 1: Released for lock 3 and lookup
+add 0: Waiting for lock 4 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740a378
+add 3: Got for lock 2 and lookup
+add 0: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740c1f0
+add 1: Waiting for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x56167740e270
+Inserting ptr 0x561677412000
+add 1: Got for lock 3 and lookup
+add 2: Waiting for lock 4 and lookup
+add 4: Waiting for lock 2 and lookup
+add 0: Got for lock 3 and lookup
+add 4: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x5616774100e8
+add 2: Got for lock 4 and lookup
+add 0: Released for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x561677412028
+Inserting ptr 0x56167740c218
+add 2: Released for lock 4 and lookup
+add 3: Waiting for lock 4 and lookup
+add 4: Waiting for lock 3 and lookup
+add 1: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740e298
+add 2: Waiting for lock 0 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740a3a0
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677412050
+add 1: Got for lock 3 and lookup
+add 0: Waiting for lock 2 and lookup
+add 1: Released for lock 3 and lookup
+add 4: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x56167740c218
+add 1: Waiting for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740c240
+add 1: Waiting for lock 4 and lookup
+add 2: Released for lock 0 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740e2c0
+add 2: Waiting for lock 1 and lookup
+add 3: Released for lock 4 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x5616774100e8
+add 3: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677410110
+add 3: Waiting for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740e2e8
+add 2: Waiting for lock 3 and lookup
+add 1: Released for lock 4 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740c240
+add 1: Waiting for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740c268
+add 1: Waiting for lock 4 and lookup
+add 4: Released for lock 0 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x561677412050
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677412078
+add 4: Waiting for lock 4 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677410110
+add 2: Got for lock 3 and lookup
+add 3: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740e310
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Released for lock 3 and lookup
+add 2: Waiting for lock 1 and lookup
+Inserting ptr 0x561677410138
+add 3: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740a3c8
+add 0: Waiting for lock 4 and lookup
+add 1: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740a3f0
+Inserting ptr 0x56167740c268
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x5616774120a0
+add 4: Waiting for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+add 0: Waiting for lock 1 and lookup
+add 1: Waiting for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740c290
+add 1: Waiting for lock 0 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740e338
+add 2: Waiting for lock 2 and lookup
+add 3: Released for lock 4 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x56167740c2b8
+add 1: Waiting for lock 3 and lookup
+Inserting ptr 0x561677410160
+add 3: Waiting for lock 4 and lookup
+add 2: Released for lock 2 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740e360
+add 2: Waiting for lock 3 and lookup
+add 4: Released for lock 1 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740c2e0
+Inserting ptr 0x5616774120c8
+add 2: Got for lock 3 and lookup
+add 4: Waiting for lock 4 and lookup
+add 1: Waiting for lock 4 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740e360
+add 2: Waiting for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740e388
+add 2: Waiting for lock 2 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x561677410188
+add 3: Waiting for lock 0 and lookup
+add 2: Released for lock 2 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x56167740e3b0
+add 2: Waiting for lock 4 and lookup
+add 1: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x56167740c308
+add 1: Waiting for lock 4 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x561677410188
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740a3f0
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 3: Released for lock 0 and lookup
+add 4: Released for lock 4 and lookup
+add 1: Got for lock 4 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740a418
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x5616774120f0
+add 4: Waiting for lock 1 and lookup
+add 0: Waiting for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740e3d8
+add 2: Waiting for lock 3 and lookup
+add 1: Released for lock 4 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x5616774101b0
+add 3: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740c330
+add 1: Waiting for lock 4 and lookup
+add 0: Released for lock 0 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740a440
+add 0: Waiting for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x561677412118
+Inserting ptr 0x56167740e400
+add 4: Waiting for lock 0 and lookup
+add 1: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+add 2: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740c358
+add 1: Waiting for lock 4 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x56167740a468
+add 0: Waiting for lock 0 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x56167740c380
+add 1: Waiting for lock 3 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x561677412140
+add 4: Waiting for lock 1 and lookup
+add 1: Released for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x56167740c380
+add 1: Waiting for lock 2 and lookup
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740a490
+add 0: Waiting for lock 3 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740c3a8
+add 3: Released for lock 1 and lookup
+add 1: Waiting for lock 2 and lookup
+Inserting ptr 0x5616774101d8
+add 3: Waiting for lock 2 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740a490
+add 0: Waiting for lock 3 and lookup
+add 0: Got for lock 3 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 0: Released for lock 3 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x561677412168
+Inserting ptr 0x56167740a4b8
+add 0: Waiting for lock 4 and lookup
+add 1: Got for lock 2 and lookup
+add 4: Waiting for lock 0 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740e428
+Inserting ptr 0x56167740c3a8
+add 1: Waiting for lock 1 and lookup
+add 0: Got for lock 4 and lookup
+add 2: Waiting for lock 3 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740c3d0
+add 1: Waiting for lock 3 and lookup
+add 0: Released for lock 4 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740a4e0
+add 0: Waiting for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677412190
+add 4: Waiting for lock 0 and lookup
+add 3: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677410200
+add 3: Waiting for lock 0 and lookup
+add 2: Released for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x56167740e450
+add 2: Waiting for lock 2 and lookup
+add 1: Released for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x56167740c3f8
+add 1: Waiting for lock 4 and lookup
+add 0: Released for lock 0 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x56167740a508
+add 0: Waiting for lock 1 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740e450
+add 2: Waiting for lock 2 and lookup
+add 1: Got for lock 4 and lookup
+add 2: Got for lock 2 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x56167740c420
+add 1: Waiting for lock 3 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740e478
+add 2: Waiting for lock 3 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x5616774121b8
+add 4: Waiting for lock 4 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740a530
+add 0: Waiting for lock 3 and lookup
+add 4: Got for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x5616774121e0
+add 4: Waiting for lock 2 and lookup
+add 1: Released for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x56167740c420
+add 1: Waiting for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740c448
+add 1: Waiting for lock 2 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740e4a0
+add 2: Waiting for lock 4 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740a530
+add 0: Waiting for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740a558
+add 2: Got for lock 4 and lookup
+add 0: Waiting for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x561677412208
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740c470
+add 1: Waiting for lock 0 and lookup
+add 4: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740e4c8
+add 2: Waiting for lock 1 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677410228
+add 3: Waiting for lock 0 and lookup
+add 0: Released for lock 2 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x561677412230
+add 4: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740a558
+add 0: Waiting for lock 2 and lookup
+add 2: Released for lock 1 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740a580
+add 0: Waiting for lock 4 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x561677412258
+add 4: Waiting for lock 0 and lookup
+add 0: Released for lock 4 and lookup
+Inserting ptr 0x56167740a5a8
+Inserting ptr 0x56167740e4c8
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x56167740c498
+add 2: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+add 1: Waiting for lock 3 and lookup
+add 0: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740e4f0
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 2: Waiting for lock 1 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x561677410250
+Inserting ptr 0x56167740c4c0
+add 1: Waiting for lock 4 and lookup
+Inserting ptr 0x561677412258
+add 3: Waiting for lock 0 and lookup
+add 0: Got for lock 4 and lookup
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677412280
+add 4: Waiting for lock 1 and lookup
+add 0: Released for lock 4 and lookup
+Inserting ptr 0x56167740a5d0
+add 0: Waiting for lock 3 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 1: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x56167740c4c0
+add 2: Got for lock 1 and lookup
+add 1: Waiting for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+add 4: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x561677410278
+Inserting ptr 0x56167740c4e8
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x56167740e518
+Inserting ptr 0x56167740a5f8
+add 4: Released for lock 1 and lookup
+add 0: Waiting for lock 0 and lookup
+add 3: Waiting for lock 4 and lookup
+add 1: Waiting for lock 3 and lookup
+Inserting ptr 0x5616774122a8
+add 4: Waiting for lock 1 and lookup
+add 2: Waiting for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x5616774102a0
+Inserting ptr 0x56167740e540
+add 2: Waiting for lock 3 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 1: Released for lock 3 and lookup
+add 3: Waiting for lock 4 and lookup
+Inserting ptr 0x5616774122d0
+add 0: Got for lock 0 and lookup
+add 4: Waiting for lock 3 and lookup
+add 0: Released for lock 0 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740c4e8
+add 1: Waiting for lock 2 and lookup
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740a620
+add 3: Released for lock 4 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x56167740c510
+add 0: Waiting for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+add 1: Waiting for lock 1 and lookup
+Inserting ptr 0x5616774122f8
+add 4: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740e568
+Inserting ptr 0x5616774102c8
+add 0: Got for lock 2 and lookup
+add 3: Waiting for lock 0 and lookup
+add 0: Released for lock 2 and lookup
+add 2: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740a620
+add 0: Waiting for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+add 1: Got for lock 1 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740a648
+add 1: Released for lock 1 and lookup
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740c538
+add 3: Got for lock 0 and lookup
+add 1: Waiting for lock 3 and lookup
+add 3: Released for lock 0 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x5616774102f0
+add 3: Waiting for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x56167740e590
+add 2: Waiting for lock 0 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740a670
+add 0: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677412320
+add 4: Waiting for lock 1 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x561677410318
+add 3: Waiting for lock 3 and lookup
+add 2: Released for lock 0 and lookup
+add 0: Got for lock 3 and lookup
+Inserting ptr 0x56167740e5b8
+add 2: Waiting for lock 2 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x56167740a698
+add 0: Waiting for lock 4 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740c560
+add 1: Waiting for lock 3 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x561677412348
+add 4: Waiting for lock 3 and lookup
+add 0: Released for lock 4 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740a6c0
+add 0: Waiting for lock 2 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677410340
+add 3: Waiting for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677412348
+add 4: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x561677412370
+add 4: Waiting for lock 2 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740c588
+add 1: Waiting for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740e5e0
+add 2: Waiting for lock 0 and lookup
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740c5b0
+add 1: Waiting for lock 3 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740e608
+add 2: Waiting for lock 0 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x561677412370
+add 4: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x561677412398
+add 2: Released for lock 0 and lookup
+add 4: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740e630
+add 2: Waiting for lock 4 and lookup
+add 1: Released for lock 3 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x56167740c5b0
+add 1: Waiting for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+add 3: Released for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x561677410368
+add 3: Waiting for lock 2 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740c5d8
+add 1: Waiting for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x5616774123c0
+add 4: Waiting for lock 0 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x5616774123e8
+add 4: Waiting for lock 1 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x56167740a6e8
+add 0: Waiting for lock 0 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740c600
+add 1: Waiting for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x56167740e658
+add 2: Waiting for lock 0 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x561677410390
+add 3: Waiting for lock 0 and lookup
+add 4: Got for lock 1 and lookup
+add 0: Got for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+add 0: Released for lock 0 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x56167740a710
+add 0: Waiting for lock 0 and lookup
+Inserting ptr 0x5616774123e8
+add 1: Released for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x56167740c628
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x5616774103b8
+add 1: Waiting for lock 3 and lookup
+add 3: Waiting for lock 1 and lookup
+add 4: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740e680
+add 2: Waiting for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740c650
+add 4: Got for lock 1 and lookup
+add 1: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740a738
+add 0: Waiting for lock 4 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677412410
+add 4: Waiting for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x5616774103e0
+add 3: Waiting for lock 0 and lookup
+add 2: Released for lock 3 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740e6a8
+add 2: Waiting for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x561677412438
+add 4: Waiting for lock 2 and lookup
+add 0: Released for lock 4 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740a760
+add 0: Waiting for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677412460
+add 4: Waiting for lock 1 and lookup
+add 0: Released for lock 2 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740a788
+add 0: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740c678
+add 1: Waiting for lock 4 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 0: Got for lock 3 and lookup
+Inserting ptr 0x561677410408
+add 3: Waiting for lock 4 and lookup
+add 0: Released for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x56167740a7b0
+add 0: Waiting for lock 0 and lookup
+add 1: Released for lock 4 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740c6a0
+add 1: Waiting for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677412488
+add 4: Waiting for lock 3 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x56167740e6d0
+add 2: Waiting for lock 4 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740a7d8
+add 0: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 0: Got for lock 3 and lookup
+Inserting ptr 0x561677412488
+add 4: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 0: Released for lock 3 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740a800
+add 0: Waiting for lock 4 and lookup
+add 3: Got for lock 4 and lookup
+add 4: Released for lock 2 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740c6c8
+add 1: Waiting for lock 0 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x561677410430
+add 3: Waiting for lock 3 and lookup
+Inserting ptr 0x5616774124b0
+add 4: Waiting for lock 0 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740e6d0
+add 2: Waiting for lock 3 and lookup
+add 1: Got for lock 0 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740e6f8
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740c6f0
+add 3: Got for lock 3 and lookup
+add 1: Waiting for lock 1 and lookup
+add 4: Got for lock 0 and lookup
+add 2: Waiting for lock 1 and lookup
+add 4: Released for lock 0 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+add 1: Got for lock 1 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x56167740a828
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x561677410458
+Inserting ptr 0x5616774124b0
+add 0: Got for lock 1 and lookup
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 3: Waiting for lock 3 and lookup
+Inserting ptr 0x5616774124d8
+add 4: Waiting for lock 0 and lookup
+add 1: Released for lock 1 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740c718
+add 1: Waiting for lock 1 and lookup
+add 4: Released for lock 0 and lookup
+add 2: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x561677412500
+add 4: Waiting for lock 3 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740a828
+add 3: Got for lock 3 and lookup
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x56167740c740
+add 0: Released for lock 1 and lookup
+add 4: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+add 1: Waiting for lock 0 and lookup
+Inserting ptr 0x561677410480
+add 3: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740a850
+add 1: Got for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x561677412528
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740e720
+add 1: Released for lock 0 and lookup
+add 2: Waiting for lock 1 and lookup
+add 4: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740c768
+add 3: Released for lock 1 and lookup
+add 1: Waiting for lock 0 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677412550
+add 4: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x5616774104a8
+add 1: Got for lock 0 and lookup
+add 3: Waiting for lock 1 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740c790
+add 1: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740a878
+add 0: Waiting for lock 2 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677412578
+add 4: Waiting for lock 1 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740a8a0
+add 0: Waiting for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x5616774104d0
+add 3: Waiting for lock 3 and lookup
+add 4: Released for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x561677412578
+add 4: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740a8a0
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x5616774125a0
+add 1: Got for lock 1 and lookup
+add 3: Released for lock 3 and lookup
+add 4: Waiting for lock 3 and lookup
+Inserting ptr 0x5616774104f8
+add 3: Waiting for lock 3 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740a8c8
+add 0: Waiting for lock 4 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 1: Released for lock 1 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x56167740c7b8
+add 1: Waiting for lock 0 and lookup
+add 0: Released for lock 4 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x5616774125c8
+add 4: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740a8c8
+add 0: Waiting for lock 3 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x56167740a8f0
+add 2: Released for lock 1 and lookup
+add 0: Waiting for lock 2 and lookup
+add 4: Got for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x5616774125f0
+Inserting ptr 0x56167740e748
+add 0: Got for lock 2 and lookup
+add 2: Waiting for lock 3 and lookup
+add 0: Released for lock 2 and lookup
+add 4: Waiting for lock 1 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740a918
+Inserting ptr 0x56167740c7e0
+add 3: Got for lock 3 and lookup
+add 1: Waiting for lock 0 and lookup
+add 0: Waiting for lock 0 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677410520
+add 3: Waiting for lock 3 and lookup
+add 1: Got for lock 0 and lookup
+add 2: Got for lock 3 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Released for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x56167740e770
+add 2: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740c808
+add 1: Waiting for lock 0 and lookup
+add 4: Got for lock 1 and lookup
+add 0: Released for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740a940
+Inserting ptr 0x561677412618
+add 0: Waiting for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+add 4: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740c830
+Inserting ptr 0x561677410520
+add 1: Waiting for lock 2 and lookup
+add 2: Released for lock 0 and lookup
+add 3: Waiting for lock 3 and lookup
+add 0: Got for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740e798
+add 2: Waiting for lock 3 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x56167740a968
+add 0: Waiting for lock 2 and lookup
+add 3: Released for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740c858
+add 1: Waiting for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x561677412640
+Inserting ptr 0x56167740e7c0
+Inserting ptr 0x561677410548
+add 2: Waiting for lock 0 and lookup
+add 3: Waiting for lock 0 and lookup
+add 0: Got for lock 2 and lookup
+add 4: Waiting for lock 3 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740a968
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 1: Got for lock 3 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740a990
+add 0: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 1: Released for lock 3 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x561677410570
+Inserting ptr 0x56167740c880
+add 0: Got for lock 0 and lookup
+add 1: Waiting for lock 2 and lookup
+add 3: Waiting for lock 4 and lookup
+add 4: Got for lock 3 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740a990
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740a9b8
+add 0: Waiting for lock 3 and lookup
+add 2: Got for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+add 3: Got for lock 4 and lookup
+add 2: Released for lock 0 and lookup
+add 3: Released for lock 4 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x561677410598
+add 3: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740e7e8
+add 2: Waiting for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+add 1: Released for lock 2 and lookup
+add 3: Released for lock 4 and lookup
+add 0: Got for lock 3 and lookup
+Inserting ptr 0x561677412640
+Inserting ptr 0x56167740c880
+add 1: Waiting for lock 2 and lookup
+Inserting ptr 0x5616774105c0
+add 1: Got for lock 2 and lookup
+add 3: Waiting for lock 4 and lookup
+add 4: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 0: Released for lock 3 and lookup
+add 4: Released for lock 2 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x561677412668
+Inserting ptr 0x56167740a9e0
+add 1: Released for lock 2 and lookup
+add 0: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740c8a8
+add 4: Waiting for lock 0 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740e810
+add 3: Got for lock 4 and lookup
+add 1: Waiting for lock 2 and lookup
+add 2: Waiting for lock 4 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677412690
+add 0: Got for lock 2 and lookup
+add 4: Waiting for lock 3 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x5616774105e8
+add 3: Waiting for lock 2 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740e838
+add 2: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740aa08
+add 0: Waiting for lock 0 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x5616774126b8
+add 4: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740c8a8
+add 1: Waiting for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740c8d0
+add 2: Released for lock 0 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x56167740e860
+add 1: Waiting for lock 0 and lookup
+add 2: Waiting for lock 4 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x5616774126e0
+add 4: Waiting for lock 4 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740aa30
+add 0: Waiting for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740e888
+add 2: Waiting for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x5616774105e8
+add 3: Waiting for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x561677410610
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740e8b0
+add 0: Released for lock 1 and lookup
+add 3: Waiting for lock 0 and lookup
+add 2: Waiting for lock 3 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740aa58
+add 4: Released for lock 4 and lookup
+add 1: Got for lock 0 and lookup
+add 0: Waiting for lock 4 and lookup
+Inserting ptr 0x5616774126e0
+add 2: Got for lock 3 and lookup
+add 1: Released for lock 0 and lookup
+add 4: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740c8f8
+add 1: Waiting for lock 0 and lookup
+add 0: Got for lock 4 and lookup
+add 2: Released for lock 3 and lookup
+add 0: Released for lock 4 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x56167740e8b0
+add 4: Got for lock 3 and lookup
+add 2: Waiting for lock 2 and lookup
+add 4: Released for lock 3 and lookup
+add 2: Got for lock 2 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740aa80
+add 0: Waiting for lock 2 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x561677410638
+Inserting ptr 0x56167740c920
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677412708
+add 4: Waiting for lock 4 and lookup
+add 1: Waiting for lock 0 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x56167740c948
+Inserting ptr 0x56167740aaa8
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740e8d8
+add 1: Waiting for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 2: Waiting for lock 1 and lookup
+add 0: Waiting for lock 2 and lookup
+Inserting ptr 0x561677410660
+add 3: Waiting for lock 3 and lookup
+add 4: Released for lock 4 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677412730
+add 4: Waiting for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740aad0
+add 2: Got for lock 1 and lookup
+add 0: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740c970
+add 1: Waiting for lock 2 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740e900
+add 2: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677410688
+add 3: Waiting for lock 3 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677412758
+add 4: Waiting for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740e928
+add 2: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740aaf8
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+add 3: Released for lock 3 and lookup
+add 0: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740c998
+add 1: Waiting for lock 4 and lookup
+Inserting ptr 0x5616774106b0
+add 3: Waiting for lock 2 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x56167740e950
+add 2: Waiting for lock 0 and lookup
+add 3: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x5616774106d8
+add 3: Waiting for lock 3 and lookup
+add 0: Released for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677412780
+add 4: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x561677410700
+add 3: Waiting for lock 0 and lookup
+Inserting ptr 0x561677412780
+add 4: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x5616774127a8
+Inserting ptr 0x56167740aaf8
+add 4: Waiting for lock 1 and lookup
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740ab20
+add 0: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 1: Released for lock 4 and lookup
+add 2: Released for lock 0 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740c9c0
+add 1: Waiting for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x5616774127d0
+add 4: Waiting for lock 1 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x561677410700
+add 0: Got for lock 0 and lookup
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x561677410728
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740e978
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x56167740ab48
+add 0: Waiting for lock 4 and lookup
+add 2: Waiting for lock 2 and lookup
+add 3: Waiting for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740c9e8
+add 1: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x5616774127f8
+add 4: Waiting for lock 0 and lookup
+add 0: Released for lock 4 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740ab70
+add 0: Waiting for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+add 3: Released for lock 1 and lookup
+Inserting ptr 0x56167740e9a0
+Inserting ptr 0x561677410750
+add 3: Waiting for lock 1 and lookup
+add 2: Waiting for lock 0 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740ab98
+add 0: Waiting for lock 1 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677412820
+add 4: Waiting for lock 4 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740e9c8
+add 2: Waiting for lock 2 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x56167740ca10
+add 1: Waiting for lock 4 and lookup
+add 2: Released for lock 2 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740e9f0
+add 2: Waiting for lock 3 and lookup
+add 3: Released for lock 1 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677410750
+add 3: Waiting for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+Inserting ptr 0x561677410778
+add 2: Released for lock 3 and lookup
+add 3: Waiting for lock 4 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740ea18
+add 4: Released for lock 4 and lookup
+add 2: Waiting for lock 3 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x56167740abc0
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677412848
+add 4: Waiting for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x5616774107a0
+add 3: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740ca38
+add 1: Waiting for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740ea40
+add 4: Got for lock 3 and lookup
+add 2: Waiting for lock 4 and lookup
+add 4: Released for lock 3 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x561677412848
+add 4: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 3: Released for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677412870
+add 4: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x5616774107c8
+add 1: Got for lock 3 and lookup
+add 3: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740abc0
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 1: Released for lock 3 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740ca60
+add 1: Waiting for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740abe8
+add 0: Waiting for lock 4 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677412898
+add 3: Got for lock 1 and lookup
+add 4: Waiting for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x5616774107f0
+add 3: Waiting for lock 3 and lookup
+add 2: Got for lock 4 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740ca60
+Inserting ptr 0x56167740ea68
+add 2: Waiting for lock 4 and lookup
+add 1: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740ca88
+add 1: Waiting for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x561677412898
+add 4: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 3: Released for lock 3 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x5616774128c0
+add 4: Waiting for lock 2 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x561677410818
+Inserting ptr 0x56167740ca88
+add 1: Waiting for lock 1 and lookup
+add 0: Got for lock 4 and lookup
+add 3: Waiting for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+Inserting ptr 0x56167740abe8
+add 0: Waiting for lock 3 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740ea90
+add 2: Waiting for lock 0 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x5616774128e8
+add 0: Got for lock 3 and lookup
+add 2: Got for lock 0 and lookup
+add 4: Waiting for lock 0 and lookup
+add 1: Released for lock 1 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740cab0
+add 1: Waiting for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+add 0: Released for lock 3 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x56167740eab8
+add 2: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740ac10
+add 0: Waiting for lock 2 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x561677410840
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x56167740cad8
+add 1: Waiting for lock 3 and lookup
+Inserting ptr 0x561677412910
+add 0: Got for lock 2 and lookup
+add 4: Waiting for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740ac10
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740ac38
+add 1: Got for lock 3 and lookup
+add 0: Waiting for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740cb00
+add 1: Waiting for lock 1 and lookup
+add 4: Released for lock 2 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x561677412910
+add 4: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 3: Released for lock 1 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x56167740ac38
+add 0: Waiting for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677410868
+add 0: Released for lock 2 and lookup
+add 3: Waiting for lock 0 and lookup
+add 1: Got for lock 1 and lookup
+add 4: Released for lock 2 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x561677412938
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740ac60
+Inserting ptr 0x56167740cb28
+add 1: Waiting for lock 4 and lookup
+add 0: Waiting for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 4: Waiting for lock 4 and lookup
+add 2: Released for lock 0 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x561677410868
+add 3: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740eae0
+add 3: Got for lock 0 and lookup
+add 2: Waiting for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 1: Got for lock 4 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x56167740eb08
+add 1: Released for lock 4 and lookup
+add 4: Got for lock 4 and lookup
+add 2: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740ac88
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x56167740cb50
+Inserting ptr 0x561677410890
+add 0: Waiting for lock 4 and lookup
+add 1: Waiting for lock 2 and lookup
+Inserting ptr 0x561677412960
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+add 3: Waiting for lock 3 and lookup
+add 4: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740eb08
+add 2: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740eb30
+Inserting ptr 0x56167740cb50
+add 1: Waiting for lock 1 and lookup
+add 4: Got for lock 3 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740cb78
+add 4: Released for lock 3 and lookup
+add 1: Waiting for lock 0 and lookup
+add 0: Got for lock 4 and lookup
+add 2: Waiting for lock 3 and lookup
+Inserting ptr 0x561677412988
+add 0: Released for lock 4 and lookup
+add 4: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740acb0
+add 1: Got for lock 0 and lookup
+add 0: Waiting for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740cb78
+add 1: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x561677412988
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x5616774129b0
+add 4: Waiting for lock 2 and lookup
+add 3: Got for lock 3 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740cba0
+add 1: Waiting for lock 0 and lookup
+add 4: Released for lock 2 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x5616774129d8
+add 4: Waiting for lock 1 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677410890
+add 3: Waiting for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+add 2: Released for lock 3 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x5616774108b8
+add 3: Waiting for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740acd8
+add 1: Got for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x5616774129d8
+add 1: Released for lock 0 and lookup
+add 4: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677412a00
+add 4: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740eb58
+add 2: Waiting for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x5616774108e0
+add 3: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740cbc8
+add 1: Waiting for lock 0 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x561677412a00
+add 4: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x561677412a28
+add 4: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740eb58
+add 2: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 4: Got for lock 1 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740eb80
+add 2: Waiting for lock 3 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x56167740cbf0
+add 1: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x561677410908
+add 3: Waiting for lock 4 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x561677412a50
+add 4: Waiting for lock 2 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x561677410908
+add 3: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677410930
+add 3: Waiting for lock 0 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740eba8
+add 2: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740cc18
+add 3: Got for lock 0 and lookup
+add 4: Released for lock 2 and lookup
+add 1: Waiting for lock 4 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x56167740acd8
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x561677412a78
+add 4: Waiting for lock 1 and lookup
+add 2: Released for lock 0 and lookup
+add 1: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740eba8
+Inserting ptr 0x561677410958
+add 3: Waiting for lock 0 and lookup
+add 2: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740cc40
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x561677410980
+add 3: Waiting for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+add 1: Waiting for lock 1 and lookup
+Inserting ptr 0x561677410980
+Inserting ptr 0x561677412aa0
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+add 4: Waiting for lock 2 and lookup
+add 3: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740cc68
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x561677412ac8
+add 4: Waiting for lock 1 and lookup
+add 1: Waiting for lock 4 and lookup
+add 1: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x56167740cc90
+add 4: Got for lock 1 and lookup
+add 1: Waiting for lock 3 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677412af0
+add 4: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 2: Released for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+add 3: Got for lock 2 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x561677412af0
+add 3: Released for lock 2 and lookup
+add 4: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740ebd0
+add 0: Got for lock 1 and lookup
+add 1: Released for lock 3 and lookup
+add 2: Waiting for lock 1 and lookup
+Inserting ptr 0x5616774109a8
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x56167740cc90
+add 3: Waiting for lock 3 and lookup
+add 0: Released for lock 1 and lookup
+add 1: Waiting for lock 3 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740ebd0
+add 2: Waiting for lock 0 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x5616774109d0
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x5616774109f8
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x56167740ad00
+Inserting ptr 0x561677410a20
+add 0: Waiting for lock 3 and lookup
+add 0: Got for lock 3 and lookup
+add 3: Waiting for lock 4 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x561677412b18
+add 1: Released for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740ccb8
+add 1: Waiting for lock 2 and lookup
+add 2: Released for lock 0 and lookup
+add 4: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740ad28
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x56167740ebf8
+add 0: Waiting for lock 2 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x561677410a48
+add 4: Got for lock 1 and lookup
+add 3: Waiting for lock 4 and lookup
+add 1: Released for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740ad50
+add 2: Waiting for lock 3 and lookup
+add 0: Waiting for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740cce0
+add 1: Waiting for lock 2 and lookup
+add 3: Released for lock 4 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x561677410a48
+add 3: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 4: Released for lock 1 and lookup
+add 3: Released for lock 3 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740cce0
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677412b40
+add 1: Waiting for lock 2 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x561677410a70
+add 2: Released for lock 3 and lookup
+add 4: Waiting for lock 0 and lookup
+add 3: Waiting for lock 4 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740ec20
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x56167740cd08
+add 1: Waiting for lock 4 and lookup
+add 2: Waiting for lock 3 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740ad50
+add 0: Waiting for lock 0 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x561677410a70
+add 3: Waiting for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+add 1: Released for lock 4 and lookup
+add 2: Got for lock 3 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740cd30
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677410a98
+add 4: Got for lock 0 and lookup
+add 2: Released for lock 3 and lookup
+add 1: Waiting for lock 3 and lookup
+add 3: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740ad78
+Inserting ptr 0x56167740ec48
+add 2: Waiting for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+add 4: Released for lock 0 and lookup
+add 0: Waiting for lock 1 and lookup
+add 1: Released for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677412b68
+add 4: Waiting for lock 0 and lookup
+add 2: Released for lock 3 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x56167740ec70
+add 2: Waiting for lock 3 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740cd58
+add 1: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740ad78
+Inserting ptr 0x561677412b90
+add 4: Waiting for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740cd80
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x56167740ada0
+Inserting ptr 0x561677412bb8
+add 3: Got for lock 3 and lookup
+add 1: Waiting for lock 4 and lookup
+add 4: Waiting for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+add 0: Waiting for lock 2 and lookup
+Inserting ptr 0x561677410ac0
+add 3: Waiting for lock 4 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x56167740ec70
+add 2: Waiting for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740ec98
+add 1: Released for lock 4 and lookup
+add 3: Got for lock 4 and lookup
+add 2: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740cda8
+add 1: Waiting for lock 0 and lookup
+add 3: Released for lock 4 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677410ae8
+add 3: Waiting for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740ecc0
+add 2: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740adc8
+add 4: Got for lock 3 and lookup
+add 0: Waiting for lock 3 and lookup
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677410b10
+add 3: Waiting for lock 3 and lookup
+Inserting ptr 0x561677412be0
+add 1: Got for lock 0 and lookup
+add 4: Waiting for lock 3 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740ece8
+add 2: Waiting for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740cdd0
+add 1: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740ece8
+add 2: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740ed10
+add 3: Got for lock 3 and lookup
+add 2: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740cdf8
+add 1: Waiting for lock 2 and lookup
+add 2: Got for lock 1 and lookup
+add 3: Released for lock 3 and lookup
+add 2: Released for lock 1 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x56167740ed38
+add 2: Waiting for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x561677410b38
+add 3: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740ce20
+add 1: Waiting for lock 0 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x561677412c08
+add 4: Waiting for lock 3 and lookup
+add 3: Released for lock 1 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740adf0
+add 0: Waiting for lock 2 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x561677410b60
+Inserting ptr 0x56167740ce20
+add 1: Waiting for lock 0 and lookup
+add 3: Waiting for lock 4 and lookup
+add 2: Got for lock 2 and lookup
+add 3: Got for lock 4 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740ce48
+add 1: Waiting for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x561677410b88
+add 3: Waiting for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x56167740ed60
+add 2: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740ce70
+add 1: Waiting for lock 4 and lookup
+add 0: Released for lock 2 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x56167740ae18
+add 0: Waiting for lock 4 and lookup
+add 2: Released for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x56167740ed60
+add 2: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740ed88
+add 2: Waiting for lock 3 and lookup
+Inserting ptr 0x561677410b88
+add 0: Got for lock 4 and lookup
+add 3: Waiting for lock 3 and lookup
+add 0: Released for lock 4 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740ae40
+add 0: Waiting for lock 2 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677410bb0
+add 3: Waiting for lock 4 and lookup
+add 4: Released for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677412c30
+add 4: Waiting for lock 1 and lookup
+add 2: Released for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x56167740edb0
+add 2: Waiting for lock 3 and lookup
+add 1: Released for lock 4 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x56167740ce98
+add 1: Waiting for lock 4 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740edd8
+add 2: Waiting for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x561677410bd8
+add 3: Waiting for lock 3 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x56167740cec0
+add 1: Waiting for lock 1 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740ae68
+add 0: Waiting for lock 0 and lookup
+add 3: Released for lock 3 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x561677410c00
+add 3: Waiting for lock 3 and lookup
+add 2: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x561677412c58
+add 4: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740ee00
+add 2: Waiting for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740cec0
+add 1: Waiting for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+add 2: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740cee8
+add 1: Waiting for lock 2 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740ee28
+add 2: Waiting for lock 1 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x561677410c28
+add 4: Released for lock 2 and lookup
+add 3: Waiting for lock 3 and lookup
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x561677412c80
+add 2: Got for lock 1 and lookup
+add 4: Waiting for lock 3 and lookup
+add 2: Released for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740cf10
+add 1: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740ee28
+add 2: Waiting for lock 1 and lookup
+add 3: Released for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x561677410c50
+add 0: Released for lock 0 and lookup
+add 3: Waiting for lock 0 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740ae90
+add 0: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740ee50
+add 2: Waiting for lock 3 and lookup
+add 1: Got for lock 1 and lookup
+add 4: Released for lock 3 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x561677412ca8
+add 2: Got for lock 3 and lookup
+add 4: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740cf38
+add 1: Waiting for lock 0 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740ee78
+add 2: Waiting for lock 4 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x561677410c78
+add 3: Waiting for lock 4 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740cf60
+add 1: Waiting for lock 4 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740aeb8
+add 0: Waiting for lock 1 and lookup
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x561677412cd0
+add 4: Waiting for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x561677410c78
+add 3: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677410ca0
+add 3: Waiting for lock 3 and lookup
+add 0: Released for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740aeb8
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x56167740aee0
+add 1: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x561677410cc8
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x56167740cf88
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740eea0
+add 2: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 3: Waiting for lock 2 and lookup
+add 0: Waiting for lock 4 and lookup
+add 1: Waiting for lock 2 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x561677412cd0
+add 4: Waiting for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x56167740eec8
+add 4: Got for lock 1 and lookup
+add 3: Released for lock 2 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x561677410cf0
+add 2: Waiting for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677412cf8
+add 4: Waiting for lock 1 and lookup
+add 3: Waiting for lock 0 and lookup
+add 1: Got for lock 2 and lookup
+add 0: Released for lock 4 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740af08
+add 0: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740cfb0
+add 1: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740eef0
+add 2: Waiting for lock 4 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740ef18
+add 2: Waiting for lock 3 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677412d20
+add 4: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740cfd8
+add 1: Waiting for lock 4 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740ef18
+add 2: Waiting for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740ef40
+add 4: Got for lock 4 and lookup
+add 2: Waiting for lock 3 and lookup
+add 4: Released for lock 4 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x561677412d20
+add 4: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x561677412d48
+add 2: Got for lock 3 and lookup
+add 4: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740d000
+add 1: Waiting for lock 0 and lookup
+add 2: Released for lock 3 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x56167740ef68
+add 2: Waiting for lock 0 and lookup
+Inserting ptr 0x561677410d18
+add 1: Got for lock 0 and lookup
+add 3: Waiting for lock 4 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x56167740d028
+add 1: Waiting for lock 1 and lookup
+add 2: Released for lock 0 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x56167740ef68
+add 2: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740ef90
+add 2: Waiting for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+add 1: Released for lock 1 and lookup
+add 3: Released for lock 4 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x561677410d40
+add 3: Waiting for lock 4 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x56167740d050
+add 1: Waiting for lock 0 and lookup
+add 2: Released for lock 1 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740efb8
+add 2: Waiting for lock 2 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740af30
+Inserting ptr 0x561677412d70
+add 4: Waiting for lock 3 and lookup
+add 2: Got for lock 2 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Released for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+add 0: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740d078
+add 1: Waiting for lock 3 and lookup
+add 3: Got for lock 4 and lookup
+add 4: Released for lock 3 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x561677412d70
+add 4: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 1: Got for lock 3 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x561677412d98
+add 4: Waiting for lock 2 and lookup
+Inserting ptr 0x561677410d68
+Inserting ptr 0x56167740efe0
+add 2: Waiting for lock 0 and lookup
+add 1: Released for lock 3 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x56167740d0a0
+add 1: Waiting for lock 0 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Waiting for lock 4 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740af58
+add 1: Released for lock 0 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740d0c8
+Inserting ptr 0x56167740f008
+add 3: Released for lock 4 and lookup
+add 1: Waiting for lock 1 and lookup
+Inserting ptr 0x561677410d90
+add 0: Waiting for lock 1 and lookup
+add 3: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 2: Waiting for lock 3 and lookup
+add 3: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x561677410db8
+add 3: Waiting for lock 2 and lookup
+add 1: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740af80
+add 0: Waiting for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x56167740f008
+add 2: Waiting for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740f030
+Inserting ptr 0x56167740d0f0
+add 2: Waiting for lock 4 and lookup
+add 0: Got for lock 3 and lookup
+Inserting ptr 0x561677412dc0
+add 4: Waiting for lock 1 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x561677410de0
+add 3: Waiting for lock 3 and lookup
+add 2: Got for lock 4 and lookup
+add 1: Waiting for lock 2 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x56167740afa8
+add 0: Waiting for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x56167740f058
+add 2: Waiting for lock 4 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740d118
+add 1: Waiting for lock 4 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740f080
+Inserting ptr 0x561677412de8
+add 4: Waiting for lock 1 and lookup
+add 2: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740afd0
+add 1: Got for lock 4 and lookup
+add 0: Waiting for lock 1 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x56167740d140
+add 1: Waiting for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677410e08
+add 3: Waiting for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740f0a8
+add 2: Waiting for lock 0 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x561677412de8
+add 4: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677412e10
+add 4: Waiting for lock 0 and lookup
+add 0: Got for lock 1 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740f0d0
+add 2: Waiting for lock 3 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 1: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740d168
+add 3: Got for lock 3 and lookup
+add 1: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740aff8
+Inserting ptr 0x561677412e38
+add 1: Got for lock 1 and lookup
+add 0: Waiting for lock 2 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677410e30
+add 3: Waiting for lock 0 and lookup
+add 4: Waiting for lock 0 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740d168
+add 1: Waiting for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740d190
+add 1: Waiting for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x56167740b020
+add 0: Waiting for lock 0 and lookup
+add 1: Released for lock 2 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x56167740d1b8
+add 1: Waiting for lock 4 and lookup
+add 2: Released for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x56167740f0f8
+add 2: Waiting for lock 3 and lookup
+add 1: Released for lock 4 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x56167740d1b8
+add 1: Waiting for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x56167740f120
+Inserting ptr 0x56167740d1e0
+add 3: Released for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x561677410e30
+add 3: Waiting for lock 0 and lookup
+add 1: Waiting for lock 3 and lookup
+add 4: Released for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 2: Waiting for lock 0 and lookup
+Inserting ptr 0x561677410e58
+add 3: Waiting for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x561677412e38
+Inserting ptr 0x56167740b048
+add 0: Waiting for lock 1 and lookup
+add 4: Waiting for lock 0 and lookup
+add 1: Got for lock 3 and lookup
+add 4: Got for lock 0 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740d208
+add 2: Got for lock 0 and lookup
+add 1: Waiting for lock 1 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677412e60
+add 4: Waiting for lock 3 and lookup
+add 0: Got for lock 1 and lookup
+add 2: Released for lock 0 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740f148
+add 2: Waiting for lock 4 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x56167740b070
+add 2: Released for lock 4 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x56167740f170
+add 0: Waiting for lock 2 and lookup
+add 2: Waiting for lock 0 and lookup
+Inserting ptr 0x561677412e88
+add 4: Waiting for lock 4 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740d230
+add 3: Got for lock 0 and lookup
+add 1: Waiting for lock 2 and lookup
+add 3: Released for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x561677410e58
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x561677410e80
+add 3: Waiting for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740f170
+add 2: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740f198
+add 2: Waiting for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x561677412eb0
+add 4: Waiting for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740b098
+add 0: Waiting for lock 0 and lookup
+add 4: Released for lock 2 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x561677412ed8
+add 4: Waiting for lock 1 and lookup
+add 1: Released for lock 2 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x56167740d258
+add 1: Waiting for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740f1c0
+add 2: Waiting for lock 3 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677412f00
+add 4: Waiting for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740f1e8
+add 2: Waiting for lock 3 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x561677410ea8
+add 3: Waiting for lock 3 and lookup
+add 1: Released for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x56167740d280
+add 1: Waiting for lock 2 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740b0c0
+add 0: Waiting for lock 0 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x561677412f28
+add 4: Waiting for lock 3 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740d2a8
+add 1: Waiting for lock 4 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677410ed0
+add 3: Waiting for lock 1 and lookup
+add 2: Released for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x56167740f210
+add 2: Waiting for lock 3 and lookup
+add 1: Released for lock 4 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740d2d0
+add 1: Waiting for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677412f50
+add 4: Waiting for lock 1 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740b0e8
+add 0: Waiting for lock 2 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x56167740f238
+add 2: Waiting for lock 0 and lookup
+add 1: Released for lock 3 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x56167740d2f8
+add 1: Waiting for lock 1 and lookup
+add 2: Released for lock 0 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x56167740f260
+add 2: Waiting for lock 3 and lookup
+add 0: Released for lock 2 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x56167740b0e8
+add 0: Waiting for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740b110
+add 0: Waiting for lock 1 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740f288
+add 3: Got for lock 1 and lookup
+add 2: Waiting for lock 3 and lookup
+add 3: Released for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677410ef8
+add 3: Waiting for lock 4 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x56167740b138
+add 0: Waiting for lock 3 and lookup
+add 1: Released for lock 1 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677412f78
+add 4: Waiting for lock 4 and lookup
+add 3: Got for lock 4 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740d320
+add 1: Waiting for lock 2 and lookup
+add 3: Released for lock 4 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740f2b0
+add 2: Waiting for lock 1 and lookup
+add 4: Released for lock 4 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x561677410f20
+Inserting ptr 0x561677412fa0
+add 4: Waiting for lock 3 and lookup
+add 1: Released for lock 2 and lookup
+add 2: Got for lock 1 and lookup
+add 3: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740d348
+add 1: Waiting for lock 0 and lookup
+add 2: Released for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740f2b0
+add 2: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x561677410f48
+add 3: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740f2d8
+add 2: Waiting for lock 0 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x561677412fa0
+add 4: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 1: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740b160
+add 4: Released for lock 3 and lookup
+add 1: Released for lock 0 and lookup
+add 0: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740f300
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x561677412fc8
+add 2: Waiting for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 0: Got for lock 3 and lookup
+Inserting ptr 0x56167740d370
+add 1: Waiting for lock 4 and lookup
+add 0: Released for lock 3 and lookup
+add 4: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740b188
+Inserting ptr 0x561677410f70
+add 0: Waiting for lock 0 and lookup
+add 2: Got for lock 4 and lookup
+add 3: Waiting for lock 2 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740b1b0
+add 4: Released for lock 2 and lookup
+add 1: Got for lock 4 and lookup
+add 0: Waiting for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x561677412ff0
+add 4: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740f328
+add 1: Released for lock 4 and lookup
+add 2: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740d398
+add 1: Waiting for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740d3c0
+add 1: Waiting for lock 3 and lookup
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x561677410f98
+add 3: Waiting for lock 4 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+Inserting ptr 0x561677413018
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x56167740b1d8
+add 0: Waiting for lock 2 and lookup
+add 4: Waiting for lock 4 and lookup
+add 2: Released for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x56167740f350
+add 2: Waiting for lock 1 and lookup
+add 0: Released for lock 2 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x56167740b200
+add 0: Waiting for lock 1 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740d3c0
+add 1: Waiting for lock 2 and lookup
+add 1: Got for lock 2 and lookup
+add 2: Got for lock 1 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740d3e8
+add 1: Waiting for lock 2 and lookup
+add 0: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740b228
+add 3: Got for lock 4 and lookup
+add 0: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740f378
+add 2: Waiting for lock 0 and lookup
+add 3: Released for lock 4 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x561677410fc0
+add 3: Waiting for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740b250
+add 0: Waiting for lock 0 and lookup
+add 4: Got for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x561677413018
+add 4: Waiting for lock 3 and lookup
+add 1: Got for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677413040
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740d410
+add 1: Waiting for lock 1 and lookup
+add 3: Got for lock 0 and lookup
+add 4: Waiting for lock 4 and lookup
+add 3: Released for lock 0 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x56167740d438
+add 1: Waiting for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x561677410fc0
+add 3: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740b278
+add 4: Got for lock 4 and lookup
+add 0: Waiting for lock 2 and lookup
+add 4: Released for lock 4 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x561677413040
+add 4: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740f3a0
+add 2: Waiting for lock 4 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Got for lock 4 and lookup
+add 4: Got for lock 3 and lookup
+add 3: Released for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677413068
+add 0: Got for lock 2 and lookup
+add 4: Waiting for lock 3 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740d460
+Inserting ptr 0x561677410fe8
+add 0: Released for lock 2 and lookup
+add 1: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740f3c8
+add 1: Got for lock 2 and lookup
+add 3: Waiting for lock 0 and lookup
+add 1: Released for lock 2 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x56167740d488
+Inserting ptr 0x56167740b2a0
+add 2: Waiting for lock 2 and lookup
+add 0: Waiting for lock 0 and lookup
+add 1: Waiting for lock 4 and lookup
+add 3: Released for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x561677411010
+add 3: Waiting for lock 1 and lookup
+add 0: Released for lock 0 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x56167740b2c8
+add 0: Waiting for lock 1 and lookup
+add 2: Released for lock 2 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x56167740f3f0
+add 2: Waiting for lock 2 and lookup
+add 1: Released for lock 4 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740d4b0
+add 1: Waiting for lock 4 and lookup
+add 3: Released for lock 1 and lookup
+add 1: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x561677411038
+add 3: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740d4d8
+add 2: Released for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+add 1: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740f3f0
+add 2: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740f418
+add 0: Got for lock 1 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677413090
+add 4: Waiting for lock 3 and lookup
+add 2: Waiting for lock 0 and lookup
+add 0: Released for lock 1 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x56167740b2f0
+add 0: Waiting for lock 3 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x561677411060
+add 3: Waiting for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740d500
+add 1: Waiting for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x5616774130b8
+add 4: Waiting for lock 2 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+add 0: Got for lock 3 and lookup
+Inserting ptr 0x56167740f440
+add 2: Waiting for lock 4 and lookup
+add 0: Released for lock 3 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740b318
+add 0: Waiting for lock 4 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x5616774130e0
+add 4: Waiting for lock 3 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x56167740f468
+add 2: Waiting for lock 3 and lookup
+add 0: Released for lock 4 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x56167740b340
+add 0: Waiting for lock 2 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740d528
+add 1: Waiting for lock 0 and lookup
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x561677411088
+add 3: Waiting for lock 1 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x56167740d550
+add 1: Waiting for lock 0 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740f490
+add 2: Waiting for lock 4 and lookup
+add 4: Got for lock 3 and lookup
+add 0: Got for lock 2 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677413108
+add 4: Waiting for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740b368
+add 0: Waiting for lock 1 and lookup
+add 4: Released for lock 2 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x561677413130
+add 4: Waiting for lock 3 and lookup
+add 3: Released for lock 1 and lookup
+Inserting ptr 0x5616774110b0
+add 3: Waiting for lock 3 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x56167740d578
+add 1: Waiting for lock 2 and lookup
+add 0: Released for lock 1 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x56167740b390
+add 0: Waiting for lock 0 and lookup
+add 1: Released for lock 2 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x56167740d5a0
+add 1: Waiting for lock 4 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740b3b8
+add 0: Waiting for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677413158
+add 4: Waiting for lock 2 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x56167740f4b8
+add 2: Waiting for lock 4 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740b3e0
+add 0: Waiting for lock 0 and lookup
+add 3: Released for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740d5c8
+add 1: Waiting for lock 2 and lookup
+add 0: Got for lock 0 and lookup
+add 4: Released for lock 2 and lookup
+add 0: Released for lock 0 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x56167740b408
+Inserting ptr 0x5616774110b0
+add 0: Waiting for lock 3 and lookup
+add 1: Released for lock 2 and lookup
+add 2: Got for lock 4 and lookup
+add 3: Waiting for lock 2 and lookup
+Inserting ptr 0x561677413180
+Inserting ptr 0x56167740d5f0
+add 1: Waiting for lock 4 and lookup
+add 3: Got for lock 2 and lookup
+add 4: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740f4e0
+add 2: Waiting for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x561677413180
+add 4: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x5616774110d8
+add 3: Waiting for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x5616774131a8
+add 4: Waiting for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+add 0: Got for lock 3 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740d618
+add 4: Released for lock 4 and lookup
+add 3: Got for lock 0 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x5616774131d0
+add 4: Waiting for lock 3 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x56167740b408
+add 0: Waiting for lock 2 and lookup
+add 1: Waiting for lock 2 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x561677411100
+add 3: Waiting for lock 4 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740b430
+add 0: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740f508
+add 1: Got for lock 2 and lookup
+add 2: Waiting for lock 1 and lookup
+add 1: Released for lock 2 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740d618
+add 1: Waiting for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x561677411128
+add 3: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740d640
+add 1: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740f530
+add 2: Waiting for lock 4 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x56167740b430
+add 0: Waiting for lock 3 and lookup
+add 1: Released for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x56167740d640
+add 1: Waiting for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+add 4: Released for lock 3 and lookup
+add 0: Got for lock 3 and lookup
+Inserting ptr 0x56167740f530
+add 2: Waiting for lock 3 and lookup
+Inserting ptr 0x5616774131d0
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x561677411150
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x56167740b458
+add 0: Waiting for lock 2 and lookup
+add 4: Waiting for lock 2 and lookup
+add 2: Released for lock 3 and lookup
+add 3: Waiting for lock 2 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x56167740f558
+add 4: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740d668
+add 3: Got for lock 2 and lookup
+add 1: Waiting for lock 0 and lookup
+add 4: Released for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740b480
+Inserting ptr 0x561677411178
+Inserting ptr 0x5616774131f8
+add 2: Waiting for lock 2 and lookup
+add 1: Released for lock 0 and lookup
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x56167740d668
+add 3: Released for lock 0 and lookup
+add 1: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 0: Waiting for lock 1 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x561677411178
+Inserting ptr 0x56167740d690
+add 2: Released for lock 2 and lookup
+add 4: Waiting for lock 1 and lookup
+add 1: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740f558
+add 2: Waiting for lock 2 and lookup
+add 3: Waiting for lock 0 and lookup
+add 0: Got for lock 1 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x5616774111a0
+add 3: Waiting for lock 1 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740f580
+add 2: Waiting for lock 0 and lookup
+add 0: Released for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740b480
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740b4a8
+add 0: Waiting for lock 0 and lookup
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+add 0: Got for lock 0 and lookup
+add 3: Released for lock 1 and lookup
+Inserting ptr 0x56167740d6b8
+add 1: Waiting for lock 2 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740f5a8
+add 4: Got for lock 1 and lookup
+add 2: Waiting for lock 3 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x5616774111c8
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x56167740b4d0
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x561677413220
+add 4: Waiting for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+add 1: Released for lock 2 and lookup
+add 2: Released for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 3: Waiting for lock 3 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x56167740d6e0
+add 4: Released for lock 3 and lookup
+add 0: Released for lock 1 and lookup
+add 1: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740f5d0
+Inserting ptr 0x56167740b4d0
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x561677413248
+add 4: Waiting for lock 2 and lookup
+add 1: Got for lock 0 and lookup
+add 2: Waiting for lock 4 and lookup
+add 0: Waiting for lock 0 and lookup
+add 3: Released for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740d6e0
+add 4: Got for lock 2 and lookup
+add 1: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x5616774111f0
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x56167740b4f8
+add 3: Waiting for lock 0 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x561677413248
+add 1: Released for lock 0 and lookup
+add 0: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740d708
+add 1: Waiting for lock 0 and lookup
+add 4: Waiting for lock 2 and lookup
+add 2: Released for lock 4 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x56167740f5d0
+add 2: Waiting for lock 3 and lookup
+add 1: Got for lock 0 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x561677411218
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x561677413270
+add 3: Waiting for lock 4 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Got for lock 3 and lookup
+add 4: Waiting for lock 1 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x56167740d708
+add 2: Released for lock 3 and lookup
+add 0: Released for lock 0 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740b520
+add 0: Waiting for lock 4 and lookup
+add 1: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740d730
+add 1: Waiting for lock 1 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740f5f8
+add 2: Waiting for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x56167740b548
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x561677413298
+add 2: Released for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 4: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740f620
+add 2: Waiting for lock 0 and lookup
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x561677411240
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740d730
+add 3: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 1: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740d758
+add 1: Waiting for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x5616774132c0
+add 4: Waiting for lock 1 and lookup
+add 2: Released for lock 0 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x56167740f648
+add 2: Waiting for lock 4 and lookup
+add 0: Released for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x56167740b548
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740b570
+add 0: Waiting for lock 1 and lookup
+add 2: Released for lock 4 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x56167740f670
+add 2: Waiting for lock 2 and lookup
+add 1: Released for lock 1 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x56167740d780
+add 1: Waiting for lock 1 and lookup
+add 2: Released for lock 2 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740f670
+add 2: Waiting for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740f698
+add 2: Waiting for lock 2 and lookup
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 2: Got for lock 2 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740f6c0
+add 2: Waiting for lock 4 and lookup
+Inserting ptr 0x561677411268
+add 3: Waiting for lock 3 and lookup
+Inserting ptr 0x5616774132c0
+add 4: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x5616774132e8
+add 4: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740b570
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740b598
+add 0: Waiting for lock 4 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x56167740f6e8
+add 2: Waiting for lock 2 and lookup
+add 0: Released for lock 4 and lookup
+Inserting ptr 0x56167740b5c0
+add 0: Waiting for lock 4 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+Inserting ptr 0x56167740b5e8
+add 0: Waiting for lock 1 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x561677411290
+add 1: Got for lock 1 and lookup
+add 3: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740f710
+add 2: Waiting for lock 1 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x5616774112b8
+add 3: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740d780
+add 1: Waiting for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740d7a8
+add 1: Waiting for lock 2 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677413310
+add 4: Waiting for lock 4 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x5616774112e0
+add 3: Waiting for lock 1 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740b610
+add 0: Waiting for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x561677413338
+add 4: Waiting for lock 4 and lookup
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x56167740d7d0
+add 1: Waiting for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740f710
+add 2: Waiting for lock 1 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x56167740b638
+add 0: Waiting for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 4: Got for lock 4 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740d7d0
+add 1: Waiting for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740d7f8
+add 1: Waiting for lock 0 and lookup
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x56167740f738
+add 2: Waiting for lock 3 and lookup
+Inserting ptr 0x561677413338
+add 4: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677413360
+add 3: Got for lock 1 and lookup
+add 4: Waiting for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677411308
+add 0: Got for lock 1 and lookup
+add 3: Waiting for lock 1 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740f738
+add 2: Waiting for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740f760
+add 2: Waiting for lock 4 and lookup
+add 0: Released for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x56167740b660
+add 0: Waiting for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740f788
+add 2: Waiting for lock 1 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740d820
+add 1: Waiting for lock 1 and lookup
+add 0: Got for lock 4 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677413360
+add 4: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 0: Released for lock 4 and lookup
+add 4: Released for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x561677413388
+add 4: Waiting for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+Inserting ptr 0x561677411330
+add 3: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740b688
+add 0: Waiting for lock 0 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x56167740f788
+add 2: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 0: Got for lock 0 and lookup
+add 3: Released for lock 2 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740b6b0
+add 4: Got for lock 1 and lookup
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x561677411330
+add 2: Released for lock 1 and lookup
+add 3: Waiting for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740f7b0
+add 2: Waiting for lock 2 and lookup
+add 3: Released for lock 1 and lookup
+Inserting ptr 0x561677411358
+add 3: Waiting for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x5616774133b0
+add 4: Waiting for lock 4 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x561677411358
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x561677411380
+add 3: Waiting for lock 1 and lookup
+add 4: Got for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x5616774133d8
+add 4: Waiting for lock 1 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740f7d8
+add 2: Waiting for lock 3 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740d820
+add 1: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740d848
+add 1: Waiting for lock 3 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740b6b0
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740b6d8
+add 3: Got for lock 1 and lookup
+add 0: Waiting for lock 3 and lookup
+add 3: Released for lock 1 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x5616774113a8
+add 3: Waiting for lock 2 and lookup
+add 2: Released for lock 3 and lookup
+add 3: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740f800
+add 2: Waiting for lock 3 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x5616774113d0
+add 3: Waiting for lock 1 and lookup
+Inserting ptr 0x561677413400
+add 4: Waiting for lock 1 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x56167740d870
+add 1: Waiting for lock 0 and lookup
+add 2: Released for lock 3 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740f828
+add 2: Waiting for lock 4 and lookup
+add 3: Released for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x5616774113f8
+add 3: Waiting for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740f828
+add 2: Waiting for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740f850
+add 2: Waiting for lock 2 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677413428
+add 4: Waiting for lock 3 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740f878
+add 2: Waiting for lock 2 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x56167740d870
+add 1: Waiting for lock 0 and lookup
+add 2: Released for lock 2 and lookup
+add 1: Got for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740d898
+add 1: Waiting for lock 3 and lookup
+add 3: Released for lock 0 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x56167740b700
+Inserting ptr 0x56167740f878
+add 0: Waiting for lock 2 and lookup
+add 2: Waiting for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x561677411420
+add 2: Released for lock 2 and lookup
+add 3: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740f8a0
+add 2: Waiting for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677413450
+add 4: Waiting for lock 0 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x56167740b728
+add 0: Waiting for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x56167740d8c0
+add 1: Waiting for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740f8c8
+add 2: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677413478
+add 4: Waiting for lock 1 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740b750
+add 0: Waiting for lock 2 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x5616774134a0
+add 4: Waiting for lock 3 and lookup
+add 2: Released for lock 0 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740f8f0
+add 2: Waiting for lock 1 and lookup
+add 3: Released for lock 3 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x561677411448
+add 3: Waiting for lock 0 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740f918
+add 2: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x5616774134c8
+add 4: Waiting for lock 0 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740f940
+add 2: Waiting for lock 1 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x56167740b778
+add 0: Waiting for lock 4 and lookup
+add 1: Released for lock 0 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x56167740d8e8
+add 1: Waiting for lock 2 and lookup
+add 0: Released for lock 4 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x56167740b7a0
+add 0: Waiting for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x56167740d8e8
+add 1: Waiting for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x56167740f968
+add 2: Waiting for lock 2 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740d910
+add 2: Got for lock 2 and lookup
+add 1: Waiting for lock 1 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740f968
+add 2: Waiting for lock 1 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740b7c8
+add 2: Got for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 0: Waiting for lock 2 and lookup
+add 4: Released for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x5616774134c8
+Inserting ptr 0x56167740f990
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 2: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740d938
+add 1: Waiting for lock 3 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x561677411470
+add 2: Got for lock 4 and lookup
+add 3: Waiting for lock 4 and lookup
+add 4: Released for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x5616774134f0
+add 4: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740f9b8
+add 3: Released for lock 4 and lookup
+add 2: Waiting for lock 0 and lookup
+Inserting ptr 0x561677411498
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Waiting for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x56167740b7f0
+Inserting ptr 0x56167740f9e0
+add 2: Waiting for lock 0 and lookup
+Inserting ptr 0x561677411498
+add 2: Got for lock 0 and lookup
+add 1: Released for lock 3 and lookup
+add 3: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740d938
+add 1: Waiting for lock 3 and lookup
+add 2: Released for lock 0 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x56167740fa08
+add 2: Waiting for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+add 3: Got for lock 0 and lookup
+add 2: Got for lock 2 and lookup
+add 3: Released for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740fa30
+Inserting ptr 0x5616774114c0
+Inserting ptr 0x56167740d960
+add 1: Waiting for lock 4 and lookup
+add 2: Waiting for lock 4 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x561677413518
+add 1: Released for lock 4 and lookup
+add 4: Waiting for lock 4 and lookup
+add 3: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740d988
+add 3: Got for lock 0 and lookup
+add 1: Waiting for lock 1 and lookup
+add 0: Waiting for lock 2 and lookup
+add 3: Released for lock 0 and lookup
+add 4: Got for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x5616774114e8
+add 3: Waiting for lock 0 and lookup
+Inserting ptr 0x561677413540
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740b7f0
+add 4: Waiting for lock 3 and lookup
+add 2: Got for lock 4 and lookup
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740b818
+add 1: Got for lock 1 and lookup
+add 0: Waiting for lock 4 and lookup
+add 1: Released for lock 1 and lookup
+add 3: Got for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740fa58
+add 2: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740d9b0
+add 1: Waiting for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x561677411510
+add 3: Waiting for lock 2 and lookup
+add 2: Released for lock 1 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x56167740fa80
+add 2: Waiting for lock 4 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x561677411538
+add 3: Waiting for lock 4 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677413568
+add 4: Waiting for lock 2 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x56167740d9b0
+add 0: Released for lock 4 and lookup
+add 1: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 4: Got for lock 2 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740d9d8
+add 4: Released for lock 2 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x561677413590
+add 4: Waiting for lock 0 and lookup
+add 1: Waiting for lock 2 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740b840
+Inserting ptr 0x56167740faa8
+add 2: Waiting for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 0: Waiting for lock 4 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x561677411560
+add 3: Waiting for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740fad0
+add 2: Waiting for lock 1 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x5616774135b8
+add 4: Waiting for lock 1 and lookup
+add 1: Got for lock 2 and lookup
+add 3: Released for lock 1 and lookup
+add 1: Released for lock 2 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x56167740da00
+add 1: Waiting for lock 2 and lookup
+add 2: Released for lock 1 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x561677411588
+add 3: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740fad0
+add 4: Got for lock 1 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740da28
+add 1: Waiting for lock 0 and lookup
+add 2: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x56167740faf8
+Inserting ptr 0x5616774135b8
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 2: Waiting for lock 3 and lookup
+add 0: Got for lock 4 and lookup
+add 4: Released for lock 0 and lookup
+add 3: Got for lock 3 and lookup
+add 0: Released for lock 4 and lookup
+Inserting ptr 0x56167740b868
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x5616774135e0
+add 3: Released for lock 3 and lookup
+add 4: Waiting for lock 4 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x56167740da50
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x5616774115b0
+add 3: Waiting for lock 0 and lookup
+add 0: Waiting for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+add 1: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740fb20
+add 2: Waiting for lock 2 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+add 3: Got for lock 0 and lookup
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x56167740b868
+add 0: Waiting for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740b890
+add 0: Waiting for lock 2 and lookup
+Inserting ptr 0x561677413608
+add 4: Waiting for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+add 1: Got for lock 0 and lookup
+Inserting ptr 0x5616774115d8
+add 3: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740fb20
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740da50
+add 0: Got for lock 2 and lookup
+add 2: Waiting for lock 1 and lookup
+add 1: Waiting for lock 0 and lookup
+add 2: Got for lock 1 and lookup
+add 0: Released for lock 2 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740b8b8
+Inserting ptr 0x56167740fb48
+add 4: Got for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 0: Waiting for lock 3 and lookup
+add 1: Released for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x56167740da78
+Inserting ptr 0x561677413630
+add 2: Waiting for lock 2 and lookup
+add 3: Got for lock 3 and lookup
+add 4: Waiting for lock 0 and lookup
+add 1: Waiting for lock 1 and lookup
+add 3: Released for lock 3 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x561677411600
+add 4: Released for lock 0 and lookup
+add 0: Got for lock 3 and lookup
+add 3: Waiting for lock 1 and lookup
+add 0: Released for lock 3 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x56167740b8b8
+add 0: Waiting for lock 3 and lookup
+add 1: Released for lock 1 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x561677413658
+Inserting ptr 0x56167740daa0
+add 1: Waiting for lock 1 and lookup
+add 2: Released for lock 2 and lookup
+add 3: Got for lock 1 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+add 3: Released for lock 1 and lookup
+Inserting ptr 0x56167740b8e0
+add 0: Waiting for lock 2 and lookup
+add 4: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740fb70
+add 2: Waiting for lock 3 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x561677411628
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677413680
+add 4: Waiting for lock 1 and lookup
+add 2: Released for lock 3 and lookup
+add 4: Got for lock 1 and lookup
+add 3: Waiting for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740fb98
+add 2: Waiting for lock 4 and lookup
+Inserting ptr 0x5616774136a8
+add 3: Released for lock 1 and lookup
+Inserting ptr 0x56167740dac8
+add 1: Waiting for lock 3 and lookup
+Inserting ptr 0x561677411650
+add 3: Waiting for lock 0 and lookup
+add 2: Got for lock 4 and lookup
+add 4: Waiting for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x56167740fbc0
+add 2: Waiting for lock 4 and lookup
+add 3: Released for lock 0 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x561677411650
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x561677411678
+add 4: Released for lock 0 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x56167740fbe8
+add 3: Waiting for lock 4 and lookup
+add 2: Waiting for lock 2 and lookup
+Inserting ptr 0x5616774136d0
+add 1: Got for lock 3 and lookup
+add 0: Released for lock 2 and lookup
+add 4: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740b908
+add 0: Waiting for lock 2 and lookup
+add 1: Released for lock 3 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740daf0
+add 1: Waiting for lock 1 and lookup
+add 3: Released for lock 4 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x5616774116a0
+add 3: Waiting for lock 4 and lookup
+add 2: Released for lock 2 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740fc10
+add 2: Waiting for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x5616774116c8
+add 3: Waiting for lock 1 and lookup
+add 4: Released for lock 0 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 2: Got for lock 4 and lookup
+Inserting ptr 0x56167740daf0
+add 1: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Released for lock 4 and lookup
+Inserting ptr 0x56167740db18
+add 3: Got for lock 1 and lookup
+add 1: Waiting for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x56167740fc38
+Inserting ptr 0x5616774136f8
+add 2: Waiting for lock 0 and lookup
+Inserting ptr 0x5616774116c8
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x5616774116f0
+add 3: Waiting for lock 0 and lookup
+add 4: Waiting for lock 3 and lookup
+add 1: Released for lock 1 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740db40
+add 1: Waiting for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x5616774136f8
+add 4: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x561677413720
+add 4: Waiting for lock 4 and lookup
+add 2: Released for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x56167740fc38
+add 2: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x56167740fc60
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x561677411718
+Inserting ptr 0x56167740db40
+add 1: Waiting for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+add 2: Waiting for lock 0 and lookup
+add 1: Got for lock 2 and lookup
+add 3: Waiting for lock 1 and lookup
+add 0: Released for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740db68
+add 1: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740b908
+add 4: Got for lock 4 and lookup
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Released for lock 4 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x561677413748
+add 4: Waiting for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+add 3: Released for lock 1 and lookup
+Inserting ptr 0x56167740fc88
+Inserting ptr 0x561677411740
+add 3: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740b930
+add 0: Waiting for lock 4 and lookup
+add 4: Got for lock 1 and lookup
+add 2: Waiting for lock 0 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x561677411768
+add 3: Waiting for lock 4 and lookup
+add 2: Released for lock 0 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x56167740fcb0
+add 2: Waiting for lock 0 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x561677413770
+add 4: Waiting for lock 3 and lookup
+add 0: Released for lock 4 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x56167740b930
+add 0: Waiting for lock 3 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x56167740b958
+add 2: Got for lock 0 and lookup
+add 0: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740db90
+add 1: Waiting for lock 1 and lookup
+add 2: Released for lock 0 and lookup
+Inserting ptr 0x56167740fcd8
+add 2: Waiting for lock 2 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 2: Got for lock 2 and lookup
+Inserting ptr 0x561677411790
+add 3: Waiting for lock 3 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740fd00
+add 2: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740b980
+add 4: Got for lock 3 and lookup
+add 0: Waiting for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x561677413798
+add 4: Waiting for lock 3 and lookup
+add 1: Released for lock 1 and lookup
+add 2: Got for lock 0 and lookup
+Inserting ptr 0x56167740dbb8
+add 1: Waiting for lock 4 and lookup
+add 2: Released for lock 0 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740fd28
+add 2: Waiting for lock 1 and lookup
+add 3: Released for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x561677411790
+add 3: Waiting for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x5616774117b8
+add 3: Waiting for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x56167740dbe0
+add 1: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x5616774137c0
+add 4: Waiting for lock 2 and lookup
+add 1: Released for lock 3 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740dbe0
+add 1: Waiting for lock 2 and lookup
+add 1: Got for lock 2 and lookup
+add 3: Got for lock 4 and lookup
+add 4: Released for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x5616774137e8
+add 4: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740dc08
+add 1: Waiting for lock 0 and lookup
+add 3: Released for lock 4 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x5616774117e0
+add 3: Waiting for lock 3 and lookup
+add 2: Released for lock 1 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740fd28
+add 2: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740fd50
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x561677413810
+add 4: Waiting for lock 4 and lookup
+add 2: Waiting for lock 4 and lookup
+add 0: Got for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740dc30
+add 1: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740b9a8
+add 0: Waiting for lock 1 and lookup
+add 4: Got for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x561677413838
+add 4: Waiting for lock 0 and lookup
+add 1: Got for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740dc58
+add 1: Waiting for lock 1 and lookup
+add 4: Released for lock 0 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x561677413838
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677413860
+add 4: Waiting for lock 0 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677411808
+add 3: Waiting for lock 4 and lookup
+add 2: Got for lock 4 and lookup
+add 2: Released for lock 4 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740fd78
+add 2: Waiting for lock 1 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677413888
+add 4: Waiting for lock 3 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740b9d0
+add 0: Waiting for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x561677413888
+add 4: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x5616774138b0
+add 4: Waiting for lock 1 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x561677411830
+add 3: Waiting for lock 2 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740fda0
+add 2: Waiting for lock 1 and lookup
+add 3: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+add 1: Got for lock 1 and lookup
+Inserting ptr 0x561677411858
+add 3: Waiting for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+Inserting ptr 0x56167740dc80
+add 1: Waiting for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740b9f8
+add 0: Waiting for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+add 2: Got for lock 1 and lookup
+Inserting ptr 0x56167740dca8
+add 1: Waiting for lock 2 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740fda0
+add 2: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 1: Got for lock 2 and lookup
+add 2: Released for lock 0 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x56167740fdc8
+add 2: Waiting for lock 2 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x5616774138d8
+add 4: Waiting for lock 4 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x56167740dcd0
+add 1: Waiting for lock 4 and lookup
+add 3: Released for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x561677411880
+add 2: Got for lock 2 and lookup
+add 3: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740b9f8
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 3: Got for lock 3 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740fdf0
+add 2: Waiting for lock 3 and lookup
+add 4: Got for lock 4 and lookup
+add 0: Released for lock 0 and lookup
+add 4: Released for lock 4 and lookup
+add 1: Got for lock 4 and lookup
+add 3: Released for lock 3 and lookup
+add 1: Released for lock 4 and lookup
+Inserting ptr 0x56167740ba20
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x5616774118a8
+add 3: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740dcf8
+add 1: Waiting for lock 2 and lookup
+add 0: Waiting for lock 0 and lookup
+Inserting ptr 0x561677413900
+add 4: Waiting for lock 4 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740fdf0
+add 2: Waiting for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740fe18
+add 3: Got for lock 4 and lookup
+add 4: Got for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+add 1: Got for lock 2 and lookup
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x561677413928
+add 2: Waiting for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+Inserting ptr 0x5616774118d0
+add 3: Waiting for lock 1 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+add 4: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740dd20
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 4: Got for lock 0 and lookup
+add 1: Waiting for lock 0 and lookup
+Inserting ptr 0x5616774118f8
+add 3: Waiting for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x56167740ba20
+Inserting ptr 0x561677413928
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 3: Released for lock 2 and lookup
+add 0: Waiting for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+add 1: Released for lock 0 and lookup
+Inserting ptr 0x56167740fe40
+Inserting ptr 0x56167740dd48
+add 1: Waiting for lock 1 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x561677413950
+add 1: Got for lock 1 and lookup
+add 2: Waiting for lock 3 and lookup
+Inserting ptr 0x56167740ba48
+add 0: Waiting for lock 1 and lookup
+add 4: Waiting for lock 1 and lookup
+Inserting ptr 0x561677411920
+add 1: Released for lock 1 and lookup
+add 2: Got for lock 3 and lookup
+add 3: Waiting for lock 2 and lookup
+add 2: Released for lock 3 and lookup
+Inserting ptr 0x56167740dd70
+Inserting ptr 0x56167740fe68
+add 1: Waiting for lock 0 and lookup
+add 2: Waiting for lock 3 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 2: Got for lock 3 and lookup
+Inserting ptr 0x561677413978
+add 4: Waiting for lock 2 and lookup
+add 2: Released for lock 3 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x56167740fe68
+add 2: Waiting for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+add 1: Got for lock 0 and lookup
+add 0: Released for lock 1 and lookup
+add 1: Released for lock 0 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x56167740ba70
+add 0: Waiting for lock 0 and lookup
+add 4: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x56167740dd98
+add 0: Got for lock 0 and lookup
+add 1: Waiting for lock 0 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x561677413978
+Inserting ptr 0x561677411948
+add 0: Released for lock 0 and lookup
+add 1: Got for lock 0 and lookup
+add 3: Waiting for lock 0 and lookup
+add 4: Waiting for lock 2 and lookup
+Inserting ptr 0x56167740ba98
+add 0: Waiting for lock 2 and lookup
+add 1: Released for lock 0 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740ddc0
+add 0: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 1: Waiting for lock 2 and lookup
+Inserting ptr 0x5616774139a0
+add 3: Got for lock 0 and lookup
+add 4: Waiting for lock 3 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740bac0
+add 0: Waiting for lock 2 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x561677411970
+add 3: Waiting for lock 2 and lookup
+add 1: Got for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740ddc0
+add 1: Waiting for lock 1 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 4: Released for lock 3 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x56167740dde8
+add 1: Waiting for lock 0 and lookup
+Inserting ptr 0x5616774139c8
+add 4: Waiting for lock 3 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x56167740bac0
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740bae8
+add 1: Got for lock 0 and lookup
+add 1: Released for lock 0 and lookup
+add 3: Released for lock 2 and lookup
+add 4: Got for lock 3 and lookup
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740de10
+add 1: Waiting for lock 4 and lookup
+add 4: Released for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x561677411998
+add 1: Released for lock 4 and lookup
+add 0: Got for lock 1 and lookup
+add 3: Waiting for lock 1 and lookup
+Inserting ptr 0x5616774139f0
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740de38
+add 0: Released for lock 1 and lookup
+add 4: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740bae8
+add 1: Waiting for lock 1 and lookup
+add 0: Waiting for lock 0 and lookup
+add 3: Released for lock 1 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x5616774119c0
+add 3: Waiting for lock 3 and lookup
+add 4: Got for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740bb10
+add 0: Waiting for lock 2 and lookup
+add 1: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740de60
+add 1: Waiting for lock 3 and lookup
+Inserting ptr 0x561677413a18
+add 4: Waiting for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x56167740bb38
+add 0: Waiting for lock 4 and lookup
+Inserting ptr 0x5616774119c0
+add 3: Waiting for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x5616774119e8
+add 3: Waiting for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x561677413a40
+add 4: Waiting for lock 4 and lookup
+Inserting ptr 0x56167740de88
+add 1: Waiting for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740bb60
+add 0: Waiting for lock 2 and lookup
+add 3: Released for lock 3 and lookup
+add 1: Got for lock 4 and lookup
+Inserting ptr 0x5616774119e8
+add 3: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677411a10
+add 3: Waiting for lock 4 and lookup
+add 1: Released for lock 4 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740deb0
+add 1: Waiting for lock 3 and lookup
+add 4: Released for lock 4 and lookup
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x561677413a68
+add 4: Waiting for lock 0 and lookup
+add 1: Released for lock 3 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740ded8
+add 1: Waiting for lock 2 and lookup
+add 4: Released for lock 0 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677413a90
+add 4: Waiting for lock 0 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x56167740bb88
+add 0: Waiting for lock 2 and lookup
+add 3: Released for lock 4 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x561677411a38
+add 3: Waiting for lock 3 and lookup
+add 1: Released for lock 2 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740df00
+add 1: Waiting for lock 2 and lookup
+add 4: Released for lock 0 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x561677413a90
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677413ab8
+add 4: Waiting for lock 4 and lookup
+add 3: Released for lock 3 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677411a60
+add 3: Waiting for lock 3 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740bbb0
+add 0: Waiting for lock 0 and lookup
+add 3: Released for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x561677411a88
+add 3: Waiting for lock 3 and lookup
+add 0: Released for lock 0 and lookup
+add 1: Got for lock 2 and lookup
+Inserting ptr 0x56167740bbd8
+add 0: Waiting for lock 2 and lookup
+add 1: Released for lock 2 and lookup
+add 4: Got for lock 4 and lookup
+Inserting ptr 0x56167740df28
+add 1: Waiting for lock 3 and lookup
+add 4: Released for lock 4 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677413ae0
+add 4: Waiting for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740bc00
+add 0: Waiting for lock 2 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677411ab0
+add 3: Waiting for lock 1 and lookup
+add 1: Got for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+Inserting ptr 0x56167740df28
+add 1: Waiting for lock 3 and lookup
+add 1: Got for lock 3 and lookup
+add 4: Got for lock 2 and lookup
+add 1: Released for lock 3 and lookup
+add 4: Released for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677413b08
+add 4: Waiting for lock 4 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740bc28
+add 0: Waiting for lock 2 and lookup
+add 3: Released for lock 1 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677411ad8
+add 3: Waiting for lock 1 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740bc50
+add 0: Waiting for lock 4 and lookup
+add 3: Released for lock 1 and lookup
+Inserting ptr 0x561677411b00
+add 3: Waiting for lock 2 and lookup
+add 4: Got for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x561677413b30
+add 4: Waiting for lock 1 and lookup
+add 3: Released for lock 2 and lookup
+Inserting ptr 0x561677411b28
+add 3: Waiting for lock 0 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740bc78
+add 0: Waiting for lock 3 and lookup
+add 4: Released for lock 1 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x561677413b58
+add 4: Waiting for lock 1 and lookup
+add 3: Released for lock 0 and lookup
+add 0: Got for lock 3 and lookup
+Inserting ptr 0x561677411b50
+add 3: Waiting for lock 0 and lookup
+add 0: Released for lock 3 and lookup
+add 3: Got for lock 0 and lookup
+Inserting ptr 0x56167740bca0
+add 0: Waiting for lock 4 and lookup
+add 3: Released for lock 0 and lookup
+add 0: Got for lock 4 and lookup
+Inserting ptr 0x561677411b78
+add 3: Waiting for lock 2 and lookup
+add 0: Released for lock 4 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x56167740bcc8
+add 0: Waiting for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x561677413b80
+add 4: Waiting for lock 1 and lookup
+add 3: Released for lock 2 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x561677411ba0
+add 3: Waiting for lock 4 and lookup
+add 0: Released for lock 1 and lookup
+add 3: Got for lock 4 and lookup
+add 3: Released for lock 4 and lookup
+add 4: Got for lock 1 and lookup
+Inserting ptr 0x561677411bc8
+add 3: Waiting for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677413b80
+add 4: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x56167740bcf0
+add 0: Waiting for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+Inserting ptr 0x56167740bd18
+add 0: Waiting for lock 4 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+Inserting ptr 0x56167740bd40
+Inserting ptr 0x561677413ba8
+add 0: Waiting for lock 0 and lookup
+add 3: Released for lock 1 and lookup
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677413bd0
+add 4: Waiting for lock 4 and lookup
+add 4: Got for lock 4 and lookup
+add 4: Released for lock 4 and lookup
+Inserting ptr 0x561677411bc8
+Inserting ptr 0x561677413bd0
+add 4: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 0: Got for lock 0 and lookup
+add 3: Waiting for lock 1 and lookup
+add 0: Released for lock 0 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x56167740bd68
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x561677413bf8
+Inserting ptr 0x56167740bd90
+add 0: Waiting for lock 3 and lookup
+add 0: Got for lock 3 and lookup
+add 4: Waiting for lock 2 and lookup
+add 0: Released for lock 3 and lookup
+add 3: Got for lock 1 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x56167740bd90
+Inserting ptr 0x561677413bf8
+add 0: Waiting for lock 3 and lookup
+add 4: Waiting for lock 2 and lookup
+add 3: Released for lock 1 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x561677411bf0
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x561677413c20
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x561677411c18
+Inserting ptr 0x56167740bdb8
+add 4: Released for lock 0 and lookup
+add 3: Waiting for lock 0 and lookup
+add 0: Waiting for lock 1 and lookup
+Inserting ptr 0x561677413c20
+add 0: Got for lock 1 and lookup
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677413c48
+add 4: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 0: Released for lock 1 and lookup
+add 3: Released for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x561677411c40
+add 3: Waiting for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+Inserting ptr 0x561677413c48
+add 4: Waiting for lock 0 and lookup
+add 4: Got for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 4: Released for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+Inserting ptr 0x56167740bdb8
+Inserting ptr 0x561677413c70
+add 0: Waiting for lock 1 and lookup
+add 4: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+Inserting ptr 0x561677411c68
+add 3: Waiting for lock 1 and lookup
+add 4: Got for lock 1 and lookup
+add 4: Released for lock 1 and lookup
+Inserting ptr 0x561677413c98
+add 0: Released for lock 1 and lookup
+add 4: Waiting for lock 0 and lookup
+Inserting ptr 0x56167740bde0
+add 0: Waiting for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Got for lock 0 and lookup
+Inserting ptr 0x56167740bde0
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+Inserting ptr 0x561677411c68
+add 3: Waiting for lock 1 and lookup
+add 0: Released for lock 0 and lookup
+add 3: Got for lock 1 and lookup
+Inserting ptr 0x56167740be08
+add 0: Waiting for lock 4 and lookup
+add 4: Released for lock 0 and lookup
+add 0: Got for lock 4 and lookup
+add 3: Released for lock 1 and lookup
+add 0: Released for lock 4 and lookup
+Inserting ptr 0x56167740be08
+add 0: Waiting for lock 3 and lookup
+Inserting ptr 0x561677411c90
+add 3: Waiting for lock 4 and lookup
+add 3: Got for lock 4 and lookup
+Inserting ptr 0x561677413cc0
+add 3: Released for lock 4 and lookup
+Inserting ptr 0x561677411cb8
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x56167740be30
+add 3: Waiting for lock 4 and lookup
+add 3: Got for lock 4 and lookup
+add 4: Waiting for lock 3 and lookup
+add 0: Waiting for lock 1 and lookup
+add 3: Released for lock 4 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Got for lock 3 and lookup
+Inserting ptr 0x56167740be58
+add 0: Waiting for lock 2 and lookup
+Inserting ptr 0x561677411ce0
+add 3: Waiting for lock 2 and lookup
+add 4: Released for lock 3 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677413ce8
+add 4: Waiting for lock 2 and lookup
+add 0: Released for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+Inserting ptr 0x56167740be80
+add 0: Waiting for lock 1 and lookup
+add 3: Released for lock 2 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Got for lock 2 and lookup
+Inserting ptr 0x56167740bea8
+add 0: Waiting for lock 4 and lookup
+add 4: Released for lock 2 and lookup
+Inserting ptr 0x561677411d08
+add 3: Waiting for lock 3 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740bea8
+add 0: Waiting for lock 3 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x56167740bed0
+add 3: Released for lock 3 and lookup
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740bed0
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740bef8
+Inserting ptr 0x561677411d30
+add 0: Waiting for lock 4 and lookup
+add 0: Got for lock 4 and lookup
+add 0: Released for lock 4 and lookup
+Inserting ptr 0x56167740bf20
+add 0: Waiting for lock 3 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+Inserting ptr 0x56167740bf48
+add 3: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677411d58
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740bf70
+add 3: Waiting for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+Inserting ptr 0x561677411d80
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 3: Released for lock 0 and lookup
+add 0: Waiting for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+Inserting ptr 0x561677411da8
+add 0: Released for lock 2 and lookup
+add 3: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x561677411da8
+add 3: Waiting for lock 3 and lookup
+add 3: Got for lock 3 and lookup
+add 3: Released for lock 3 and lookup
+Inserting ptr 0x56167740bf98
+add 0: Waiting for lock 1 and lookup
+add 0: Got for lock 1 and lookup
+add 0: Released for lock 1 and lookup
+Inserting ptr 0x56167740bfc0
+add 0: Waiting for lock 0 and lookup
+add 0: Got for lock 0 and lookup
+add 0: Released for lock 0 and lookup
+Inserting ptr 0x56167740bfe8
+add 0: Waiting for lock 3 and lookup
+add 0: Got for lock 3 and lookup
+add 0: Released for lock 3 and lookup
+After Size: 1000
+Resolving 1
+Resolving 2
+Resolving 3
+Resolving 4
+Resolving 5
+Resolving 6
+Resolving 7
+Before Size: 1000
+add 1: Waiting for lock 0
+Inserting ptr 0x56167740e220
+add 1: Got for lock 0
+Inserting ptr 0x5616774100c0
+add 2: Waiting for lock 2 and lookup
+add 4: Waiting for lock 4
+Inserting ptr 0x56167740a170
+add 1: Released for lock 0
+add 4: Got for lock 4
+add 2: Got for lock 2 and lookup
+add 0: Waiting for lock 2 and lookup
+add 4: Released for lock 4
+Inserting ptr 0x56167740c088
+add 3: Waiting for lock 1 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x561677411f88
+add 0: Got for lock 2 and lookup
+add 1: Waiting for lock 1 and lookup
+Inserting ptr 0x56167740e310
+add 4: Waiting for lock 3 and lookup
+add 0: Released for lock 2 and lookup
+add 2: Waiting for lock 0 and lookup
+add 1: Got for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+add 1: Released for lock 1 and lookup
+add 4: Got for lock 3 and lookup
+rem 1: Waiting for lock 3 and lookup
+add 3: Released for lock 1 and lookup
+rem 1: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+Inserting ptr 0x56167740b3b8
+add 4: Waiting for lock 3
+rem 1: Released for lock 3 and lookup
+add 0: Waiting for lock 2 and lookup
+Inserting ptr 0x561677410688
+add 2: Got for lock 0 and lookup
+rem 1: Waiting for lock 1 and lookup
+add 4: Got for lock 3
+add 4: Released for lock 3
+Inserting ptr 0x561677412348
+add 3: Waiting for lock 3 and lookup
+add 2: Released for lock 0 and lookup
+add 4: Waiting for lock 2 and lookup
+add 0: Got for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 4: Waiting for lock 2
+add 2: Waiting for lock 3
+add 4: Got for lock 2
+add 4: Released for lock 2
+Inserting ptr 0x561677412370
+add 4: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 4: Waiting for lock 1
+add 4: Got for lock 1
+add 0: Released for lock 2 and lookup
+add 4: Released for lock 1
+rem 0: Waiting for lock 2 and lookup
+add 2: Got for lock 3
+Inserting ptr 0x5616774123e8
+add 2: Released for lock 3
+add 4: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 4: Released for lock 2 and lookup
+add 3: Got for lock 3 and lookup
+Inserting ptr 0x56167740e8b0
+rem 4: Waiting for lock 2 and lookup
+add 3: Released for lock 3 and lookup
+rem 1: Got for lock 1 and lookup
+add 2: Waiting for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+add 3: Waiting for lock 3
+add 3: Got for lock 3
+add 3: Released for lock 3
+Inserting ptr 0x561677410890
+add 2: Released for lock 2 and lookup
+add 3: Waiting for lock 2 and lookup
+rem 1: Released for lock 1 and lookup
+rem 0: Got for lock 2 and lookup
+add 3: Got for lock 2 and lookup
+add 1: Waiting for lock 2
+add 2: Waiting for lock 1
+rem 0: Released for lock 2 and lookup
+rem 4: Got for lock 2 and lookup
+add 1: Got for lock 2
+add 3: Released for lock 2 and lookup
+add 1: Released for lock 2
+add 2: Got for lock 1
+Inserting ptr 0x56167740cce0
+Inserting ptr 0x56167740b5e8
+add 1: Waiting for lock 3 and lookup
+add 2: Released for lock 1
+add 1: Got for lock 3 and lookup
+Inserting ptr 0x56167740f2b0
+rem 3: Waiting for lock 3 and lookup
+add 1: Released for lock 3 and lookup
+rem 4: Released for lock 2 and lookup
+Inserting ptr 0x561677412960
+rem 3: Got for lock 3 and lookup
+add 0: Waiting for lock 1 and lookup
+add 4: Waiting for lock 2 and lookup
+rem 3: Released for lock 3 and lookup
+add 0: Got for lock 1 and lookup
+add 2: Waiting for lock 2 and lookup
+add 4: Got for lock 2 and lookup
+add 0: Released for lock 1 and lookup
+add 4: Released for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+rem 1: Waiting for lock 3 and lookup
+Inserting ptr 0x561677412c08
+add 4: Waiting for lock 3 and lookup
+add 4: Got for lock 3 and lookup
+add 4: Released for lock 3 and lookup
+add 4: Waiting for lock 0
+add 4: Got for lock 0
+add 4: Released for lock 0
+Inserting ptr 0x561677412e38
+add 3: Waiting for lock 0
+add 4: Waiting for lock 1 and lookup
+add 3: Got for lock 0
+add 4: Got for lock 1 and lookup
+add 2: Released for lock 2 and lookup
+add 3: Released for lock 0
+rem 1: Got for lock 3 and lookup
+add 0: Waiting for lock 4
+Inserting ptr 0x561677410e30
+add 4: Released for lock 1 and lookup
+rem 1: Released for lock 3 and lookup
+add 2: Waiting for lock 4
+add 3: Waiting for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+rem 4: Waiting for lock 2 and lookup
+add 1: Waiting for lock 1
+add 0: Got for lock 4
+add 1: Got for lock 1
+add 1: Released for lock 1
+Inserting ptr 0x56167740d730
+add 2: Got for lock 4
+add 3: Released for lock 1 and lookup
+rem 4: Got for lock 2 and lookup
+add 0: Released for lock 4
+add 2: Released for lock 4
+rem 4: Released for lock 2 and lookup
+Inserting ptr 0x56167740f530
+add 3: Waiting for lock 0
+add 4: Waiting for lock 0
+add 1: Waiting for lock 0 and lookup
+add 3: Got for lock 0
+Inserting ptr 0x56167740be08
+add 3: Released for lock 0
+Inserting ptr 0x561677411178
+add 1: Got for lock 0 and lookup
+add 0: Waiting for lock 3 and lookup
+add 3: Waiting for lock 1 and lookup
+add 1: Released for lock 0 and lookup
+add 2: Waiting for lock 3 and lookup
+add 4: Got for lock 0
+add 4: Released for lock 0
+Inserting ptr 0x561677413c48
+add 4: Waiting for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+rem 1: Waiting for lock 3 and lookup
+rem 1: Got for lock 3 and lookup
+Inserting ptr 0x5616774112e0
+rem 1: Released for lock 3 and lookup
+add 3: Waiting for lock 0 and lookup
+add 3: Got for lock 0 and lookup
+add 2: Got for lock 3 and lookup
+add 3: Released for lock 0 and lookup
+rem 3: Waiting for lock 0 and lookup
+rem 3: Got for lock 0 and lookup
+rem 3: Released for lock 0 and lookup
+Inserting ptr 0x561677411628
+add 3: Waiting for lock 1 and lookup
+add 3: Got for lock 1 and lookup
+add 3: Released for lock 1 and lookup
+add 2: Released for lock 3 and lookup
+rem 3: Waiting for lock 2 and lookup
+add 4: Got for lock 1 and lookup
+rem 3: Got for lock 2 and lookup
+rem 3: Released for lock 2 and lookup
+add 2: Waiting for lock 1
+add 4: Released for lock 1 and lookup
+add 0: Got for lock 3 and lookup
+add 2: Got for lock 1
+add 2: Released for lock 1
+Inserting ptr 0x56167740f788
+add 2: Waiting for lock 2 and lookup
+add 0: Released for lock 3 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+Inserting ptr 0x56167740f7b0
+add 2: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+Inserting ptr 0x56167740f918
+add 2: Waiting for lock 3 and lookup
+add 2: Got for lock 3 and lookup
+add 2: Released for lock 3 and lookup
+rem 2: Waiting for lock 1 and lookup
+rem 2: Got for lock 1 and lookup
+rem 2: Released for lock 1 and lookup
+add 2: Waiting for lock 1
+add 2: Got for lock 1
+add 2: Released for lock 1
+Inserting ptr 0x56167740fad0
+add 2: Waiting for lock 2 and lookup
+add 2: Got for lock 2 and lookup
+add 2: Released for lock 2 and lookup
+add 2: Waiting for lock 2
+add 2: Got for lock 2
+add 2: Released for lock 2
+Inserting ptr 0x56167740fb20
+add 2: Waiting for lock 1 and lookup
+add 2: Got for lock 1 and lookup
+add 2: Released for lock 1 and lookup
+add 2: Waiting for lock 1
+add 2: Got for lock 1
+add 2: Released for lock 1
+Inserting ptr 0x56167740fda0
+add 2: Waiting for lock 0 and lookup
+add 2: Got for lock 0 and lookup
+add 2: Released for lock 0 and lookup
+After Size: 1001
+sim: sim.cc:171: int main(int, char**): Assertion `cols.size() == n_particles' failed.
+srun: error: soctf-pdc-013: task 0: Aborted (core dumped)
+Job ended at Sun Sep 22 12:02:54 AM +08 2024

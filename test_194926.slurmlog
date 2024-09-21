@@ -1,0 +1,25 @@
+We are running on soctf-pdc-014.d1.comp.nus.edu.sg
+Job started at Sun Sep 22 12:21:53 AM +08 2024
+Arguments to srun: ./sim ./tests/small/random70.in 5
+<INPUT_PATH>: ./tests/small/random70.in
+<NUM_THREADS>: 5
+Number of particles: 1000
+Square size: 70
+Radius: 1
+Number of steps: 100
+Initializing simulation validator.
+Initialized simulation validator.
+Before Size: 0
+After Size: 1000
+Resolving 1
+Resolving 2
+Resolving 3
+Resolving 4
+Resolving 5
+Resolving 6
+Resolving 7
+Before Size: 1000
+After Size: 999
+sim: sim.cc:148: int main(int, char**): Assertion `cols.size() == n_particles' failed.
+srun: error: soctf-pdc-014: task 0: Aborted (core dumped)
+Job ended at Sun Sep 22 12:21:54 AM +08 2024

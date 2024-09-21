@@ -1,0 +1,166 @@
+We are running on soctf-pdc-014.d1.comp.nus.edu.sg
+Job started at Sun Sep 22 12:16:53 AM +08 2024
+Arguments to srun: ./sim ./tests/small/random70.in 5
+<INPUT_PATH>: ./tests/small/random70.in
+<NUM_THREADS>: 5
+srun: error: soctf-pdc-014: task 0: Exited with exit code 1
+Number of particles: 1000
+Square size: 70
+Radius: 1
+Number of steps: 100
+Initializing simulation validator.
+Initialized simulation validator.
+Before Size: 0
+After Size: 1000
+Resolving 1
+Resolving 2
+Resolving 3
+Resolving 4
+Resolving 5
+Resolving 6
+Resolving 7
+Before Size: 1000
+After Size: 1000
+Resolving 1
+Resolving 2
+Resolving 3
+Resolving 4
+Resolving 5
+Resolving 6
+[Particle-Particle] Unhandled collision at step: 2
+[Particle-Particle] Collision occured between particle indices 831 and 96. Now printing information..
+particle idx: 831
+previous location: 22.7132, 29.6495
+previous velocity: 0.394407, 0.3343
+particle idx: 96
+previous location: 24.3868, 31.0924
+previous velocity: -0.0733324, 0.178411
+particle idx: 831
+current location: 23.1077, 29.9838
+current velocity: 0.394407, 0.3343
+particle idx: 96
+currrent location: 24.3134, 31.2708
+currrent velocity: -0.0733324, 0.178411
+--- (VALIDATOR DEBUG) Particle group in previous step: 
+particle idx: 311
+location: 27.6158, 23.9667
+velocity: -0.307609, -0.199045
+particle idx: 210
+location: 27.5451, 24.6678
+velocity: 0.219705, -0.0567355
+particle idx: 77
+location: 26.3519, 26.4059
+velocity: 0.358595, -0.279413
+particle idx: 847
+location: 24.7811, 26.0192
+velocity: 0.201522, 0.142813
+particle idx: 848
+location: 23.3125, 27.5222
+velocity: 0.278734, 0.0144318
+particle idx: 564
+location: 24.4259, 24.6205
+velocity: -0.0442995, 0.198644
+particle idx: 104
+location: 22.2937, 27.0906
+velocity: -0.223245, -0.603624
+particle idx: 3
+location: 23.2858, 25.0627
+velocity: -0.355903, 0.724133
+particle idx: 137
+location: 22.6823, 29.4825
+velocity: 0.212625, -0.384335
+particle idx: 892
+location: 23.8238, 27.733
+velocity: 0.244122, 0.428857
+particle idx: 757
+location: 23.6227, 24.3812
+velocity: -0.285946, 0.121772
+particle idx: 488
+location: 19.7739, 26.8059
+velocity: 0.66627, 0.0613335
+particle idx: 831
+location: 22.7132, 29.6495
+velocity: 0.394407, 0.3343
+particle idx: 393
+location: 18.8538, 25.7177
+velocity: -0.144631, 0.244192
+particle idx: 929
+location: 19.74, 27.5898
+velocity: -0.447956, 0.392006
+particle idx: 976
+location: 23.0499, 30.8446
+velocity: -0.272872, 0.568502
+particle idx: 96
+location: 24.3868, 31.0924
+velocity: -0.0733324, 0.178411
+particle idx: 822
+location: 19.357, 23.8991
+velocity: -0.285874, 0.191958
+particle idx: 10
+location: 24.5843, 32.4871
+velocity: 0.277776, 0.176308
+particle idx: 321
+location: 18.338, 23.8603
+velocity: -0.547396, -0.0415523
+--- (VALIDATOR DEBUG) Particle group in this step: 
+particle idx: 311
+location: 27.3082, 23.7677
+velocity: -0.307609, -0.199045
+particle idx: 210
+location: 27.7648, 24.6111
+velocity: 0.369398, -0.271897
+particle idx: 77
+location: 26.7105, 26.1265
+velocity: 0.476916, -0.0697585
+particle idx: 847
+location: 24.9826, 26.162
+velocity: 0.28094, -0.0841123
+particle idx: 848
+location: 23.5912, 27.5366
+velocity: 0.324609, 0.239157
+particle idx: 564
+location: 24.3816, 24.8192
+velocity: 0.387953, -0.189245
+particle idx: 104
+location: 22.0705, 26.487
+velocity: -0.0924747, 0.173731
+particle idx: 3
+location: 22.9299, 25.7869
+velocity: 0.199798, 0.206928
+particle idx: 137
+location: 22.8949, 29.0981
+velocity: -0.0156311, 0.10341
+particle idx: 892
+location: 24.0679, 28.1619
+velocity: 0.260822, 0.415528
+particle idx: 757
+location: 23.3368, 24.503
+velocity: -0.0661233, -0.57182
+particle idx: 488
+location: 20.4402, 26.8673
+velocity: -0.231956, 0.411151
+particle idx: 831
+location: 23.1077, 29.9838
+velocity: 0.394407, 0.3343
+particle idx: 393
+location: 18.7092, 25.9619
+velocity: -0.565686, 0.137818
+particle idx: 929
+location: 19.2921, 27.9818
+velocity: -0.668976, 0.606573
+particle idx: 976
+location: 22.777, 31.4131
+velocity: -0.272872, 0.568502
+particle idx: 96
+location: 24.3134, 31.2708
+velocity: -0.0733324, 0.178411
+particle idx: 822
+location: 19.0711, 24.0911
+velocity: -0.265869, 0.0885704
+particle idx: 10
+location: 24.8621, 32.6635
+velocity: 0.277776, 0.176308
+particle idx: 321
+location: 17.7906, 23.8187
+velocity: -0.547396, -0.0415523
+Job ended at Sun Sep 22 12:16:54 AM +08 2024

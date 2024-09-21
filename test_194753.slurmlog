@@ -1,0 +1,13 @@
+We are running on soctf-pdc-013.d1.comp.nus.edu.sg
+Job started at Sat Sep 21 11:37:53 PM +08 2024
+Arguments to srun: ./sim ./tests/small/random70.in 5
+<INPUT_PATH>: ./tests/small/random70.in
+<NUM_THREADS>: 5
+Number of particles: 1000
+Square size: 70
+Radius: 1
+Number of steps: 100
+Initializing simulation validator.
+Initialized simulation validator.
+srun: error: soctf-pdc-013: task 0: Segmentation fault (core dumped)
+Job ended at Sat Sep 21 11:37:53 PM +08 2024
