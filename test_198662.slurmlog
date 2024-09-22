@@ -1,0 +1,13 @@
+We are running on soctf-pdc-013.d1.comp.nus.edu.sg
+Job started at Sun Sep 22 09:22:00 PM +08 2024
+Arguments to srun: ./sim tests/small/random80.in 8
+<INPUT_PATH>: tests/small/random80.in
+<NUM_THREADS>: 8
+Number of particles: 1000
+Square size: 66
+Radius: 1
+Number of steps: 100
+Initializing simulation validator.
+Initialized simulation validator.
+Simulation validated successfully :)
+Job ended at Sun Sep 22 09:22:00 PM +08 2024
