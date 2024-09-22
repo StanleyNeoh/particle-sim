@@ -152,18 +152,23 @@ int main(int argc, char* argv[]) {
 
     PBuckets cols(n_particles, n_cols, "cols");
     PBuckets bnds(n_particles, n_cols-1, "bnds");
+    std::vector<int> inspect(n_particles, 0);
+
     int ind;
     for (int step = 0; step < n_steps; step++) {
+        int threshold = 0;
+
         // Translate and organise particles to columns
-        #pragma omp parallel for shared(particles, cols, bnds) private(ind)
+        #pragma omp parallel for shared(particles, cols, bnds, inspect) private(ind)
         for (ind = 0; ind < n_particles; ind++) {
             auto& p = particles[ind];
             p.loc.x += p.vel.x;
             p.loc.y += p.vel.y;
 
-            const int col_i = std::clamp(static_cast<int>(p.loc.x / col_size), 0, n_cols-1);
-            const double l = col_size * col_i;
-            const double r = col_size * (col_i+1);
+            int col_i = std::clamp(static_cast<int>(p.loc.x / col_size), 0, n_cols-1);
+            double l = col_size * col_i;
+            double r = col_size * (col_i+1);
+            inspect[ind] = threshold;
             cols.add(col_i, ind);
             if (col_i > 0 && p.loc.x - l <= width) {
                 bnds.add(col_i-1, ind);
@@ -179,22 +184,29 @@ int main(int argc, char* argv[]) {
             had_unresolved = false;
 
             // Resolve collisions within column
-            #pragma omp parallel for shared(had_unresolved)
+            #pragma omp parallel for shared(had_unresolved, inspect)
             for (const auto& col: cols.buckets) {
                 int n = col.size();
                 for (int i1 = 0; i1 < n; i1++) {
-                    Particle& p1 = particles[col[i1]];
+                    int p1i = col[i1];
+                    Particle& p1 = particles[p1i];
                     for (auto i2 = i1+1; i2 < n; i2++) {
-                        Particle& p2 = particles[col[i2]];
+                        int p2i = col[i2];
+                        Particle& p2 = particles[p2i];
+                        if (inspect[p1i] < threshold && inspect[p2i] < threshold) continue;
                         if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
                             resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
                             had_unresolved = true;
+                            inspect[p1i] = threshold + 1;
+                            inspect[p2i] = threshold + 1;
                         }
                     }
 
+                    if (inspect[p1i] < threshold) continue;
                     if (is_wall_collision(p1.loc, p1.vel, square_size, radius)) {
                         resolve_wall_collision(p1.loc, p1.vel, square_size, radius);
                         had_unresolved = true;
+                        inspect[p1i] = threshold + 1;
                     }
                 }
             }
@@ -204,16 +216,23 @@ int main(int argc, char* argv[]) {
             for (const auto& bnd: bnds.buckets) {
                 int n = bnd.size();
                 for (int i1 = 0; i1 < n; i1++) {
-                    Particle& p1 = particles[bnd[i1]];
+                    int p1i = bnd[i1];
+                    Particle& p1 = particles[p1i];
                     for (int i2 = i1+1; i2 < n; i2++) {
-                        Particle& p2 = particles[bnd[i2]];
+                        int p2i = bnd[i2];
+                        Particle& p2 = particles[p2i];
+                        if (inspect[p1i] < threshold && inspect[p2i] < threshold) continue;
                         if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
                             resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
                             had_unresolved = true;
+                            inspect[p1i] = threshold + 1;
+                            inspect[p2i] = threshold + 1;
                         }
                     }
                 }
             }
+
+            threshold++;
         }
 
         #if CHECK == 1
