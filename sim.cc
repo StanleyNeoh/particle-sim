@@ -158,7 +158,6 @@ int main(int argc, char* argv[]) {
         }
         #pragma omp barrier
 
-        int c = 0;
         bool had_unresolved = true;
         while (had_unresolved) {
             had_unresolved = false;
