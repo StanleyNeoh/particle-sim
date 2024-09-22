@@ -12,12 +12,53 @@
 #include "sim_validator.h"
 
 #include <iostream>
+struct PBucket {
+    std::vector<int> bucket;
+    omp_lock_t lock;
 
-struct ParticleBuckets {
+    PBucket() {
+        omp_init_lock(&lock);
+    }
+
+    ~PBucket() {
+        omp_destroy_lock(&lock);
+    }
+
+    bool contains(int particle) const {
+        auto it = find(bucket.begin(), bucket.end(), particle);
+        return it == bucket.end();
+    }
+
+    void add(int particle) {
+        omp_set_lock(&lock);
+        bucket.push_back(particle);
+        omp_unset_lock(&lock);
+    }
+
+    void remove(int particle) {
+        omp_set_lock(&lock);
+        auto it = std::find(bucket.begin(), bucket.end(), particle);
+        std::swap(*it, bucket.back());
+        bucket.pop_back();
+        omp_unset_lock(&lock);
+    }
+
+    void clear() {
+        bucket.clear();
+    }
+
+    int size() const {
+        return bucket.size();
+    }
+
+    int operator[](int i) const {
+        return bucket[i];
+    }
+};
+
+struct PBuckets {
     std::string name;
-
-    std::vector<omp_lock_t> bucket_locks;
-    std::vector<std::vector<int>> buckets;
+    std::vector<PBucket> buckets;
 
     // No lookup_locks required.
     // Lookup write access happens on add / remove calls
@@ -39,20 +80,9 @@ struct ParticleBuckets {
     };
 
 
-    ParticleBuckets(int n_items, int n_buckets, const std::string& name): name(name) {
+    PBuckets(int n_items, int n_buckets, const std::string& name): name(name) {
         lookup = std::vector<int>(n_items, -1);
-        buckets = std::vector<std::vector<int>>(n_buckets, std::vector<int>());
-        bucket_locks = std::vector<omp_lock_t>(n_buckets);
-        for (auto& bucket_lock: bucket_locks) {
-            omp_init_lock(&bucket_lock);
-        }
-    }
-
-    ~ParticleBuckets() {
-        int n = bucket_locks.size();
-        for (int i = 0; i < n; i++) {
-            omp_destroy_lock(&bucket_locks[i]);
-        }
+        buckets = std::vector<PBucket>(n_buckets, PBucket());
     }
 
     void empty() {
@@ -65,35 +95,20 @@ struct ParticleBuckets {
         if (lookup[particle] >= 0) {
             int pb = lookup[particle];
             if (pb == i) return;
-
-            omp_set_lock(&bucket_locks[pb]);
-            auto it = std::find(buckets[pb].begin(), buckets[pb].end(), particle);
-            std::swap(*it, buckets[pb].back());
-            buckets[pb].pop_back();
-            omp_unset_lock(&bucket_locks[pb]);
+            buckets[pb].remove(particle);
         }
-
-        omp_set_lock(&bucket_locks[i]);
-        buckets[i].push_back(particle);
-        omp_unset_lock(&bucket_locks[i]);
-
+        buckets[i].add(particle);
         lookup[particle] = i;
     }
 
     void remove(int particle) {
         int pb = lookup[particle];
         if (pb < 0) return;
-
-        omp_set_lock(&bucket_locks[pb]);
-        auto it = std::find(buckets[pb].begin(), buckets[pb].end(), particle);
-        std::swap(*it, buckets[pb].back());
-        buckets[pb].pop_back();
-        omp_unset_lock(&bucket_locks[pb]);
-
+        buckets[pb].remove(particle);
         lookup[particle] = -1;
     }
 
-    std::vector<int> operator[](int i) const {
+    PBucket operator[](int i) const {
         return buckets[i];
     }
 
@@ -135,8 +150,8 @@ int main(int argc, char* argv[]) {
     int n_cols = std::min(params.param_threads, static_cast<int>(square_size / (2 * width + 0.1)));
     double col_size = (double) square_size / n_cols;
 
-    ParticleBuckets cols(n_particles, n_cols, "cols");
-    ParticleBuckets bnds(n_particles, n_cols-1, "bnds");
+    PBuckets cols(n_particles, n_cols, "cols");
+    PBuckets bnds(n_particles, n_cols-1, "bnds");
     int ind;
     for (int step = 0; step < n_steps; step++) {
         // Translate and organise particles to columns
