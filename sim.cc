@@ -6,6 +6,7 @@
 #include <algorithm>
 #include <unordered_map>
 #include <set>
+#include <cstdarg>
 
 #include "collision.h"
 #include "io.h"
@@ -26,12 +27,28 @@ struct ParticleComp {
 using ParticleSet = std::set<Particle*, ParticleComp>;
 
 class PBuckets {
-    public:
+    private:
         std::string name;
         std::unordered_map<Particle*, int> lookup;
         omp_lock_t lookup_lock;
-        std::vector<ParticleSet> buckets;
         std::vector<omp_lock_t> bucket_locks;
+
+        void log(const char* format, ...) {
+            # pragma omp critical
+            {
+                printf("[%d: %s] ", omp_get_thread_num(), name.c_str());
+                va_list args;
+                va_start(args, format);
+                vprintf(format, args);
+                va_end(args);
+                printf("\n");
+                std::cout.flush();
+            }
+        };
+
+
+    public:
+        std::vector<ParticleSet> buckets;
         PBuckets(int size, const std::string& name): name(name) {
             buckets.resize(size);
             bucket_locks.resize(size);
@@ -57,11 +74,7 @@ class PBuckets {
         }
 
         void add(int i, Particle* ptr) {
-            omp_set_lock(&lookup_lock);
-            bool found = lookup.find(ptr) != lookup.end();
-            omp_unset_lock(&lookup_lock);
-
-            if (found) {
+            if (lookup.find(ptr) != lookup.end()) {
                 int pb = lookup[ptr];
                 if (pb == i) return;
 
@@ -161,6 +174,7 @@ int main(int argc, char* argv[]) {
         bool had_unresolved = true;
         while (had_unresolved) {
             had_unresolved = false;
+
             // Resolve collisions within column
             #pragma omp parallel for shared(had_unresolved)
             for (const auto& col: cols.buckets) {
