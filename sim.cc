@@ -15,11 +15,12 @@
 
 struct ParticleComp {
     bool operator()(const Particle* p1, const Particle* p2) const {
-        if (p1 == p2) return false;
-        if (p1->loc.y != p2->loc.y) {
-            return p1->loc.y < p2->loc.y;
-        }
-        return p1->loc.x < p2->loc.x;
+        return p1 < p2;
+        // if (p1 == p2) return false;
+        // if (p1->loc.y != p2->loc.y) {
+        //     return p1->loc.y < p2->loc.y;
+        // }
+        // return p1->loc.x < p2->loc.x;
     };
 };
 using ParticleSet = std::set<Particle*, ParticleComp>;
@@ -65,28 +66,16 @@ class PBuckets {
                 if (pb == i) return;
 
                 omp_set_lock(&bucket_locks[pb]);
-                if (buckets[pb].find(ptr) != buckets[pb].end()) {
-                    printf("[%d: %s] %p found in lookup. pb = %d, found and erasing from bucket.\n", omp_get_thread_num(), name.c_str(), (void*) ptr, pb);
-                    buckets[pb].erase(ptr);
-                } else {
-                    printf("[%d: %s] %p found in lookup. pb = %d, but unable to find in bucket. This should not happen\n", omp_get_thread_num(), name.c_str(), (void*) ptr, pb);
-                }
+                buckets[pb].erase(ptr);
                 omp_unset_lock(&bucket_locks[pb]);
             }
 
             omp_set_lock(&bucket_locks[i]);
-            if (buckets[i].find(ptr) != buckets[i].end()) {
-                printf("[%d: %s] Strange, %p already found in i = %d when adding. This should not happen\n", omp_get_thread_num(), name.c_str(), (void*) ptr, i);
-            } else {
-                printf("[%d: %s] %p not found in i = %d when adding. As expected\n", omp_get_thread_num(), name.c_str(), (void*) ptr, i);
-                buckets[i].insert(ptr);
-                printf("[%d: %s] Added %p to i = %d? %d\n", omp_get_thread_num(), name.c_str(), (void*) ptr, i, buckets[i].find(ptr) != buckets[i].end());
-            }
+            buckets[i].insert(ptr);
             omp_unset_lock(&bucket_locks[i]);
 
             omp_set_lock(&lookup_lock);
-                lookup[ptr] = i;
-                printf("[%d: %s] Tagged %p to i = %d\n", omp_get_thread_num(), name.c_str(), (void*) ptr, i);
+            lookup[ptr] = i;
             omp_unset_lock(&lookup_lock);
         }
 
@@ -94,14 +83,11 @@ class PBuckets {
             if (lookup.find(ptr) == lookup.end()) return;
             int pb = lookup[ptr];
             omp_set_lock(&bucket_locks[pb]);
-                assert(buckets[pb].find(ptr) != buckets[pb].end());
-                buckets[pb].erase(ptr);
-                assert(buckets[pb].find(ptr) == buckets[pb].end());
+            buckets[pb].erase(ptr);
             omp_unset_lock(&bucket_locks[pb]);
 
             omp_set_lock(&lookup_lock);
-                lookup.erase(ptr);
-                assert(lookup.find(ptr) == lookup.end());
+            lookup.erase(ptr);
             omp_unset_lock(&lookup_lock);
         }
 
@@ -149,26 +135,12 @@ int main(int argc, char* argv[]) {
 
     PBuckets cols(n_cols, "cols");
     PBuckets bnds(n_cols-1, "bnds");
-    printf("Made bucket %s\n", cols.name.c_str());
-    printf("Col bucket: %p\n", (void*) &cols.buckets);
-    printf("Col bucket lock: %p\n", (void*) &cols.bucket_locks);
-    printf("Col lookup: %p\n", (void*) &cols.lookup);
-    printf("Col lookup lock: %p\n", (void*) &cols.lookup_lock);
-
-    printf("Made bucket %s\n", bnds.name.c_str());
-    printf("Bnds bucket: %p\n", (void*) &bnds.buckets);
-    printf("Bnds bucket lock: %p\n", (void*) &bnds.bucket_locks);
-    printf("Bnds lookup: %p\n", (void*) &bnds.lookup);
-    printf("Bnds lookup lock: %p\n", (void*) &bnds.lookup_lock);
-
     int ind;
     for (int step = 0; step < n_steps; step++) {
         // Translate and organise particles to columns
-        printf("Before Size: %d\n", cols.size());
         #pragma omp parallel for shared(particles, cols, bnds) private(ind)
         for (ind = 0; ind < n_particles; ind++) {
             auto& p = particles[ind];
-            printf("[%d] taking %p\n", omp_get_thread_num(), (void*) &p);
             p.loc.x += p.vel.x;
             p.loc.y += p.vel.y;
 
@@ -185,17 +157,11 @@ int main(int argc, char* argv[]) {
             }
         }
         #pragma omp barrier
-        printf("After Size: %d\n", cols.size());
-        std::cout.flush();
-        assert(cols.size() == n_particles);
-
 
         int c = 0;
         bool had_unresolved = true;
         while (had_unresolved) {
             had_unresolved = false;
-            printf("Resolving %d\n", ++c);
-
             // Resolve collisions within column
             #pragma omp parallel for shared(had_unresolved)
             for (const auto& col: cols.buckets) {
@@ -203,7 +169,7 @@ int main(int argc, char* argv[]) {
                     Particle* p1 = *it1;
                     for (auto it2 = std::next(it1); it2 != col.end(); it2++) {
                         Particle* p2 = *it2;
-                        if (p1->loc.y - p2->loc.y > width) break;
+                        // if (p1->loc.y - p2->loc.y > width) break;
                         if (is_particle_collision(p1->loc, p1->vel, p2->loc, p2->vel, radius)) {
                             resolve_particle_collision(p1->loc, p1->vel, p2->loc, p2->vel);
                             had_unresolved = true;
@@ -225,7 +191,7 @@ int main(int argc, char* argv[]) {
                     Particle* p1 = *it1;
                     for (auto it2 = std::next(it1); it2 != bnd.end(); it2++) {
                         Particle* p2 = *it2;
-                        if (p2->loc.y - p1->loc.y > width) break;
+                        // if (p2->loc.y - p1->loc.y > width) break;
                         if (is_particle_collision(p1->loc, p1->vel, p2->loc, p2->vel, radius)) {
                             resolve_particle_collision(p1->loc, p1->vel, p2->loc, p2->vel);
                             had_unresolved = true;
