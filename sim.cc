@@ -12,112 +12,182 @@
 #include "sim_validator.h"
 
 #include <iostream>
-struct PBucket {
-    std::vector<int> bucket;
-    omp_lock_t lock;
 
-    PBucket() {
-        omp_init_lock(&lock);
-    }
-
-    ~PBucket() {
-        omp_destroy_lock(&lock);
-    }
-
-    bool contains(int particle) const {
-        auto it = find(bucket.begin(), bucket.end(), particle);
-        return it == bucket.end();
-    }
-
-    void add(int particle) {
-        omp_set_lock(&lock);
-        bucket.push_back(particle);
-        omp_unset_lock(&lock);
-    }
-
-    void remove(int particle) {
-        omp_set_lock(&lock);
-        auto it = std::find(bucket.begin(), bucket.end(), particle);
-        std::swap(*it, bucket.back());
-        bucket.pop_back();
-        omp_unset_lock(&lock);
-    }
-
-    void clear() {
-        bucket.clear();
-    }
-
-    int size() const {
-        return bucket.size();
-    }
-
-    int operator[](int i) const {
-        return bucket[i];
+inline void log(const char* format, ...) {
+    #pragma omp critical
+    {
+        printf("[%d] ", omp_get_thread_num());
+        va_list args;
+        va_start(args, format);
+        vprintf(format, args);
+        va_end(args);
+        printf("\n");
+        std::cout.flush();
     }
 };
 
-struct PBuckets {
-    std::string name;
-    std::vector<PBucket> buckets;
+struct PCell {
+    std::vector<int> cell;
+    omp_lock_t lock;
+
+    PCell(int upper_size) {
+        cell.reserve(upper_size);
+        omp_init_lock(&lock);
+    }
+
+    ~PCell() {
+        omp_destroy_lock(&lock);
+    }
+
+    bool contains(int p_index) const {
+        auto it = std::find(cell.begin(), cell.end(), p_index);
+        return it == cell.end();
+    }
+
+    void add(int p_index) {
+        omp_set_lock(&lock);
+        cell.push_back(p_index);
+        omp_unset_lock(&lock);
+    }
+
+    void remove(int p_index) {
+        omp_set_lock(&lock);
+        auto it = std::find(cell.begin(), cell.end(), p_index);
+        std::swap(*it, cell.back());
+        cell.pop_back();
+        omp_unset_lock(&lock);
+    }
+
+    inline void clear() {
+        cell.clear();
+    }
+
+    inline int size() const {
+        return cell.size();
+    }
+
+    int operator[](int i) const {
+        return cell[i];
+    }
+
+    std::vector<int>::const_iterator begin() const {
+        return cell.begin();
+    }
+
+    std::vector<int>::const_iterator end() const {
+        return cell.end();
+    }
+};
+
+struct PGrid {
+    int n_rows;
+    int n_cols;
 
     // No lookup_locks required.
     // Lookup write access happens on add / remove calls
     // Each particle will be called by exactly 1 thread only.
     // No concurrent access to same particle by multiple threads when add / remove calls.
     std::vector<int> lookup;
+    std::vector<PCell> cells;
 
-    void log(const char* format, ...) {
-        # pragma omp critical
-        {
-            printf("[%d: %s] ", omp_get_thread_num(), name.c_str());
-            va_list args;
-            va_start(args, format);
-            vprintf(format, args);
-            va_end(args);
-            printf("\n");
-            std::cout.flush();
-        }
-    };
-
-
-    PBuckets(int n_items, int n_buckets, const std::string& name): name(name) {
-        lookup = std::vector<int>(n_items, -1);
-        buckets = std::vector<PBucket>(n_buckets, PBucket());
-    }
+    PGrid(int n_cols, int n_rows, int n_particles): 
+        n_rows(n_rows), n_cols(n_cols), lookup(n_particles, -1), cells(n_rows * n_cols, PCell(n_particles)) { }
 
     void empty() {
-        for (auto& b: buckets) {
-            b.clear();
-        }
+        for (auto& b: cells) b.clear();
     }
 
-    void add(int i, int particle) {
-        if (lookup[particle] >= 0) {
-            int pb = lookup[particle];
+    void add(int r, int c, int p_index) {
+        int i = r * n_cols + c;
+        if (lookup[p_index] >= 0) {
+            int pb = lookup[p_index];
             if (pb == i) return;
-            buckets[pb].remove(particle);
+            cells[pb].remove(p_index);
         }
-        buckets[i].add(particle);
-        lookup[particle] = i;
+        cells[i].add(p_index);
+        lookup[p_index] = i;
     }
 
-    void remove(int particle) {
-        int pb = lookup[particle];
+    void remove(int p_index) {
+        int pb = lookup[p_index];
         if (pb < 0) return;
-        buckets[pb].remove(particle);
-        lookup[particle] = -1;
+        cells[pb].remove(p_index);
+        lookup[p_index] = -1;
     }
 
-    PBucket operator[](int i) const {
-        return buckets[i];
+    PCell& operator[](int i) {
+        return cells[i];
+    }
+
+    PCell& get(int r, int c) {
+        int i = r * n_cols + c;
+        return cells[i];
     }
 
     int size() {
         int total = 0;
-        for (auto& s: buckets) {
+        for (auto& s: cells) {
             total += s.size();
         }
         return total;
+    }
+};
+
+struct PManager {
+    std::vector<omp_lock_t> particle_locks;
+    std::vector<int> inspect;
+    int threshold;
+
+    PManager(int n_particles): particle_locks(n_particles), inspect(n_particles, 0), threshold(0) {
+        for(auto& lock: particle_locks) {
+            omp_init_lock(&lock);
+        }
+    }
+
+    ~PManager() {
+        for(auto& lock: particle_locks) {
+            omp_destroy_lock(&lock);
+        }
+    }
+
+    void reset_inspect() {
+        threshold = 0;
+    }
+
+    void mark_to_inspect(int i) {
+        inspect[i] = threshold;
+    }
+
+    void inspect_all() {
+        threshold++;
+    }
+
+    void mark_to_reinspect(int i) {
+        inspect[i] = threshold + 1;
+    }
+
+    bool is_inspected(int i) {
+        return inspect[i] <= threshold;
+    }
+
+    void single_lock(int i) {
+        omp_set_lock(&particle_locks[i]);
+    }
+
+    void single_unlock(int i) {
+        omp_unset_lock(&particle_locks[i]);
+    }
+
+    void pair_lock(int i, int j) {
+        if (j < i) std::swap(i, j);
+        omp_set_lock(&particle_locks[i]);
+        omp_set_lock(&particle_locks[j]);
+    }
+
+    void pair_unlock(int i, int j) {
+        if (j < i) std::swap(i, j);
+        omp_unset_lock(&particle_locks[i]);
+        omp_unset_lock(&particle_locks[j]);
     }
 };
 
@@ -147,36 +217,27 @@ int main(int argc, char* argv[]) {
     int n_steps = params.param_steps;
     double width = 2 * radius;
 
-    int n_cols = std::min(params.param_threads, static_cast<int>(square_size / (2 * width + 0.1)));
-    double col_size = (double) square_size / n_cols;
+    int n_rows = static_cast<int>(square_size / (width + 0.1));
+    int n_cols = n_rows;
+    double row_size = (double) square_size / n_rows;
+    double col_size = row_size;
 
-    PBuckets cols(n_particles, n_cols, "cols");
-    PBuckets bnds(n_particles, n_cols-1, "bnds");
-    std::vector<int> inspect(n_particles, 0);
+    PGrid grid(n_rows, n_cols, n_particles);
+    PManager pmanager(n_particles);
+    log("n_rows: %d, row_size: %lf, radius: %d, size: %d", n_rows, row_size, radius, square_size);
 
-    int ind;
     for (int step = 0; step < n_steps; step++) {
-        int threshold = 0;
-
         // Translate and organise particles to columns
-        #pragma omp parallel for shared(particles, cols, bnds, inspect) private(ind)
-        for (ind = 0; ind < n_particles; ind++) {
-            auto& p = particles[ind];
+        int pi;
+        #pragma omp parallel for shared(particles, pmanager) private(pi)
+        for (pi = 0; pi < n_particles; pi++) {
+            auto& p = particles[pi];
             p.loc.x += p.vel.x;
             p.loc.y += p.vel.y;
 
-            int col_i = std::clamp(static_cast<int>(p.loc.x / col_size), 0, n_cols-1);
-            double l = col_size * col_i;
-            double r = col_size * (col_i+1);
-            inspect[ind] = threshold;
-            cols.add(col_i, ind);
-            if (col_i > 0 && p.loc.x - l <= width) {
-                bnds.add(col_i-1, ind);
-            } else if (col_i < n_cols-1 && r - p.loc.x <= width) {
-                bnds.add(col_i, ind);
-            } else {
-                bnds.remove(ind);
-            }
+            int r_i = std::clamp(static_cast<int>(p.loc.y / row_size), 0, n_rows-1);
+            int c_i = std::clamp(static_cast<int>(p.loc.x / col_size), 0, n_rows-1);
+            grid.add(r_i, c_i, pi);
         }
 
         bool had_unresolved = true;
@@ -184,55 +245,97 @@ int main(int argc, char* argv[]) {
             had_unresolved = false;
 
             // Resolve collisions within column
-            #pragma omp parallel for shared(had_unresolved, inspect)
-            for (const auto& col: cols.buckets) {
-                int n = col.size();
-                for (int i1 = 0; i1 < n; i1++) {
-                    int p1i = col[i1];
-                    Particle& p1 = particles[p1i];
-                    for (auto i2 = i1+1; i2 < n; i2++) {
-                        int p2i = col[i2];
-                        Particle& p2 = particles[p2i];
-                        if (inspect[p1i] < threshold && inspect[p2i] < threshold) continue;
-                        if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
-                            resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
-                            had_unresolved = true;
-                            inspect[p1i] = threshold + 1;
-                            inspect[p2i] = threshold + 1;
-                        }
-                    }
+            int r, c;
+            #pragma omp parallel for shared(had_unresolved, pmanager) private(r, c) collapse(2)
+            for (r=0; r < n_rows; r++) {
+                for (c=0; c < n_cols; c++) {
+                    PCell& cell = grid.get(r, c);
+                    for (int i = 0; i < cell.size(); i++) {
+                        int p1i = cell[i];
+                        Particle& p1 = particles[p1i];
 
-                    if (inspect[p1i] < threshold) continue;
-                    if (is_wall_collision(p1.loc, p1.vel, square_size, radius)) {
-                        resolve_wall_collision(p1.loc, p1.vel, square_size, radius);
-                        had_unresolved = true;
-                        inspect[p1i] = threshold + 1;
+                        // Within Cell
+                        for (int j = i+1; j < cell.size(); j++) {
+                            int p2i = cell[j];
+                            Particle& p2 = particles[p2i];
+                            if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
+                                pmanager.pair_lock(p1i, p2i);
+                                resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
+                                pmanager.pair_unlock(p1i, p2i);
+                                had_unresolved = true;
+                            }
+                        }
+
+                        // With top cell
+                        if (r > 0) {
+                            PCell& other_cell = grid.get(r-1, c);
+                            for (int j = 0; j < other_cell.size(); j++) {
+                                int p2i = other_cell[j];
+                                Particle& p2 = particles[p2i];
+                                if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
+                                    pmanager.pair_lock(p1i, p2i);
+                                    resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
+                                    pmanager.pair_unlock(p1i, p2i);
+                                    had_unresolved = true;
+                                }
+                            }
+                        }
+
+                        // With left cell
+                        if (c > 0) {
+                            PCell& other_cell = grid.get(r, c-1);
+                            for (int j = 0; j < other_cell.size(); j++) {
+                                int p2i = other_cell[j];
+                                Particle& p2 = particles[p2i];
+                                if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
+                                    pmanager.pair_lock(p1i, p2i);
+                                    resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
+                                    pmanager.pair_unlock(p1i, p2i);
+                                    had_unresolved = true;
+                                }
+                            }
+                        }
+
+                        // With top left cell
+                        if (r > 0 && c > 0) {
+                            PCell& other_cell = grid.get(r-1, c-1);
+                            for (int j = 0; j < other_cell.size(); j++) {
+                                int p2i = other_cell[j];
+                                Particle& p2 = particles[p2i];
+                                if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
+                                    pmanager.pair_lock(p1i, p2i);
+                                    resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
+                                    pmanager.pair_unlock(p1i, p2i);
+                                    had_unresolved = true;
+                                }
+                            }
+                        }
+
+                        // With top right cell
+                        if (r > 0 && c < n_cols-1) {
+                            PCell& other_cell = grid.get(r-1, c+1);
+                            for (int j = 0; j < other_cell.size(); j++) {
+                                int p2i = other_cell[j];
+                                Particle& p2 = particles[p2i];
+                                if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
+                                    pmanager.pair_lock(p1i, p2i);
+                                    resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
+                                    pmanager.pair_unlock(p1i, p2i);
+                                    had_unresolved = true;
+                                }
+                            }
+                        }
+
+                        if (is_wall_collision(p1.loc, p1.vel, square_size, radius)) {
+                            pmanager.single_lock(p1i);
+                            resolve_wall_collision(p1.loc, p1.vel, square_size, radius);
+                            pmanager.mark_to_reinspect(p1i);
+                            pmanager.single_unlock(p1i);
+                            had_unresolved = true;
+                        }
                     }
                 }
             }
-
-            // Resolve collision on boundries
-            #pragma omp parallel for shared(had_unresolved)
-            for (const auto& bnd: bnds.buckets) {
-                int n = bnd.size();
-                for (int i1 = 0; i1 < n; i1++) {
-                    int p1i = bnd[i1];
-                    Particle& p1 = particles[p1i];
-                    for (int i2 = i1+1; i2 < n; i2++) {
-                        int p2i = bnd[i2];
-                        Particle& p2 = particles[p2i];
-                        if (inspect[p1i] < threshold && inspect[p2i] < threshold) continue;
-                        if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
-                            resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
-                            had_unresolved = true;
-                            inspect[p1i] = threshold + 1;
-                            inspect[p2i] = threshold + 1;
-                        }
-                    }
-                }
-            }
-
-            threshold++;
         }
 
         #if CHECK == 1
