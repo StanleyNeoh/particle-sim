@@ -205,7 +205,7 @@ int main(int argc, char* argv[]) {
     std::vector<int> life(n_particles, 0);
 
     for (int step = 0; step < n_steps; step++) {
-        int threshold = 0;
+        int minlife = 0;
         // Translate and organise particles to columns
         int pi;
         #pragma omp parallel for schedule(static) shared(particles, pmanager) private(pi)
@@ -225,7 +225,7 @@ int main(int argc, char* argv[]) {
             had_unresolved = false;
 
             int r, c;
-            #pragma omp parallel for shared(had_unresolved, particles, pmanager, threshold) private(r, c) collapse(2)
+            #pragma omp parallel for shared(had_unresolved, particles, pmanager, minlife) private(r, c) collapse(2)
             for (r=0; r < n_rows; r++) {
                 for (c=0; c < n_cols; c++) {
                     PCell& cell = grid.get(r, c);
@@ -238,14 +238,14 @@ int main(int argc, char* argv[]) {
                             int p2i = cell[j];
                             Particle& p2 = particles[p2i];
                             if (
-                                (life[p1i] >= threshold || life[p2i] >= threshold) &&
+                                (life[p1i] >= minlife || life[p2i] >= minlife) &&
                                 is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)
                             ) {
                                 pmanager.pair_lock(p1i, p2i);
                                 resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
                                 pmanager.pair_unlock(p1i, p2i);
-                                life[p1i] = threshold+1;
-                                life[p2i] = threshold+1;
+                                life[p1i] = minlife+1;
+                                life[p2i] = minlife+1;
                                 had_unresolved = true;
                             }
                         }
@@ -258,14 +258,14 @@ int main(int argc, char* argv[]) {
                                     int p2i = other_cell[j];
                                     Particle& p2 = particles[p2i];
                                     if (
-                                        (life[p1i] >= threshold || life[p2i] >= threshold) &&
+                                        (life[p1i] >= minlife || life[p2i] >= minlife) &&
                                         is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)
                                     ) {
                                         pmanager.pair_lock(p1i, p2i);
                                         resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
                                         pmanager.pair_unlock(p1i, p2i);
-                                        life[p1i] = threshold+1;
-                                        life[p2i] = threshold+1;
+                                        life[p1i] = minlife+1;
+                                        life[p2i] = minlife+1;
                                         had_unresolved = true;
                                     }
                                 }
@@ -277,14 +277,14 @@ int main(int argc, char* argv[]) {
                                 int p2i = other_cell[j];
                                 Particle& p2 = particles[p2i];
                                 if (
-                                    (life[p1i] >= threshold || life[p2i] >= threshold) &&
+                                    (life[p1i] >= minlife || life[p2i] >= minlife) &&
                                     is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)
                                 ) {
                                     pmanager.pair_lock(p1i, p2i);
                                     resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
                                     pmanager.pair_unlock(p1i, p2i);
-                                    life[p1i] = threshold+1;
-                                    life[p2i] = threshold+1;
+                                    life[p1i] = minlife+1;
+                                    life[p2i] = minlife+1;
                                     had_unresolved = true;
                                 }
                             }
@@ -296,14 +296,14 @@ int main(int argc, char* argv[]) {
                                     int p2i = other_cell[j];
                                     Particle& p2 = particles[p2i];
                                     if (
-                                        (life[p1i] >= threshold || life[p2i] >= threshold) &&
+                                        (life[p1i] >= minlife || life[p2i] >= minlife) &&
                                         is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)
                                     ) {
                                         pmanager.pair_lock(p1i, p2i);
                                         resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
                                         pmanager.pair_unlock(p1i, p2i);
-                                        life[p1i] = threshold+1;
-                                        life[p2i] = threshold+1;
+                                        life[p1i] = minlife+1;
+                                        life[p2i] = minlife+1;
                                         had_unresolved = true;
                                     }
                                 }
@@ -317,30 +317,30 @@ int main(int argc, char* argv[]) {
                                 int p2i = other_cell[j];
                                 Particle& p2 = particles[p2i];
                                 if (
-                                    (life[p1i] >= threshold || life[p2i] >= threshold) &&
+                                    (life[p1i] >= minlife || life[p2i] >= minlife) &&
                                     is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)
                                 ) {
                                     pmanager.pair_lock(p1i, p2i);
                                     resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
                                     pmanager.pair_unlock(p1i, p2i);
-                                    life[p1i] = threshold+1;
-                                    life[p2i] = threshold+1;
+                                    life[p1i] = minlife+1;
+                                    life[p2i] = minlife+1;
                                     had_unresolved = true;
                                 }
                             }
                         }
 
-                        if (life[p1i] >= threshold && is_wall_collision(p1.loc, p1.vel, square_size, radius)) {
+                        if (life[p1i] >= minlife && is_wall_collision(p1.loc, p1.vel, square_size, radius)) {
                             pmanager.single_lock(p1i);
                             resolve_wall_collision(p1.loc, p1.vel, square_size, radius);
                             pmanager.single_unlock(p1i);
-                            life[p1i] = threshold+1;
+                            life[p1i] = minlife+1;
                             had_unresolved = true;
                         }
                     }
                 }
             }
-            threshold++;
+            minlife++;
         }
 
         #if CHECK == 1
