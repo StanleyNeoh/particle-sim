@@ -34,5 +34,9 @@ $(EXECUTABLES): %: %.o io.o sim_validator.a
 $(PERF_EXECUTABLES): %.perf: %.o.perf io.o
 	$(CXX) $(CXXFLAGS) -DCHECK=0 $(RELEASEFLAGS) -o $@ $^
 
+bonus: sim.o sim.o.perf io.o sim_validator.a
+	$(CXX) $(CXXFLAGS) -DCHECK=1 $(RELEASEFLAGS) -o bonus sim.o io.o sim_validator.a
+	$(CXX) $(CXXFLAGS) -DCHECK=0 $(RELEASEFLAGS) -o bonus.perf sim.o.perf io.o
+
 clean:
-	$(RM) *.o *.o.perf $(EXECUTABLES) $(PERF_EXECUTABLES)
+	$(RM) *.o *.o.perf $(EXECUTABLES) $(PERF_EXECUTABLES) bonus bonus.perf

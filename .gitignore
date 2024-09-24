@@ -4,3 +4,6 @@ sim.perf
 *.o
 *.o.perf
 !sim_validator.a
+bonus
+bonus.perf
+*.slurmlog
