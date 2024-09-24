@@ -1,0 +1,30 @@
+We are running on soctf-pdc-012.d1.comp.nus.edu.sg
+Job started at Tue Sep 24 01:05:44 PM +08 2024
+Arguments to srun: perf stat -e cache-misses,cache-references -r 3 ./sim.perf tests/standard/10k_density_0.9.in 8
+<INPUT_PATH>: tests/standard/10k_density_0.9.in
+<NUM_THREADS>: 8
+Number of particles: 10000
+Square size: 10000
+Radius: 53
+Number of steps: 100
+<INPUT_PATH>: tests/standard/10k_density_0.9.in
+<NUM_THREADS>: 8
+Number of particles: 10000
+Square size: 10000
+Radius: 53
+Number of steps: 100
+<INPUT_PATH>: tests/standard/10k_density_0.9.in
+<NUM_THREADS>: 8
+Number of particles: 10000
+Square size: 10000
+Radius: 53
+Number of steps: 100
+
+ Performance counter stats for './sim.perf tests/standard/10k_density_0.9.in 8' (3 runs):
+
+           170,307      cache-misses              #    0.022 % of all cache refs      ( +- 14.91% )
+       782,871,094      cache-references                                              ( +-  2.08% )
+
+            0.9989 +- 0.0242 seconds time elapsed  ( +-  2.43% )
+
+Job ended at Tue Sep 24 01:05:47 PM +08 2024

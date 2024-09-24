@@ -1,0 +1,36 @@
+We are running on soctf-pdc-012.d1.comp.nus.edu.sg
+Job started at Tue Sep 24 01:05:39 PM +08 2024
+Arguments to srun: perf stat -r 3 ./bench-73.perf tests/standard/10k_density_0.9.in 8
+<INPUT_PATH>: tests/standard/10k_density_0.9.in
+<NUM_THREADS>: 8
+Number of particles: 10000
+Square size: 10000
+Radius: 53
+Number of steps: 100
+<INPUT_PATH>: tests/standard/10k_density_0.9.in
+<NUM_THREADS>: 8
+Number of particles: 10000
+Square size: 10000
+Radius: 53
+Number of steps: 100
+<INPUT_PATH>: tests/standard/10k_density_0.9.in
+<NUM_THREADS>: 8
+Number of particles: 10000
+Square size: 10000
+Radius: 53
+Number of steps: 100
+
+ Performance counter stats for './bench-73.perf tests/standard/10k_density_0.9.in 8' (3 runs):
+
+            546.91 msec task-clock                #    0.979 CPUs utilized            ( +-  0.68% )
+                 5      context-switches          #    9.021 /sec                     ( +- 20.00% )
+                 0      cpu-migrations            #    0.000 /sec                   
+               708      page-faults               #    1.277 K/sec                    ( +-  0.19% )
+     2,272,472,941      cycles                    #    4.100 GHz                      ( +-  0.41% )
+     2,216,673,413      instructions              #    0.97  insn per cycle           ( +-  0.00% )
+       223,928,989      branches                  #  404.014 M/sec                    ( +-  0.00% )
+        24,961,303      branch-misses             #   11.15% of all branches          ( +-  0.16% )
+
+           0.55851 +- 0.00378 seconds time elapsed  ( +-  0.68% )
+
+Job ended at Tue Sep 24 01:05:41 PM +08 2024
