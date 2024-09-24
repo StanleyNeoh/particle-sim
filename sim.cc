@@ -135,10 +135,8 @@ struct PGrid {
 
 struct PManager {
     std::vector<omp_lock_t> particle_locks;
-    std::vector<int> inspect;
-    int threshold;
 
-    PManager(int n_particles): particle_locks(n_particles), inspect(n_particles, 0), threshold(0) {
+    PManager(int n_particles): particle_locks(n_particles) {
         for(auto& lock: particle_locks) {
             omp_init_lock(&lock);
         }
@@ -148,26 +146,6 @@ struct PManager {
         for(auto& lock: particle_locks) {
             omp_destroy_lock(&lock);
         }
-    }
-
-    void reset_inspect() {
-        threshold = 0;
-    }
-
-    void mark_to_inspect(int i) {
-        inspect[i] = threshold;
-    }
-
-    void inspect_all() {
-        threshold++;
-    }
-
-    void mark_to_reinspect(int i) {
-        inspect[i] = threshold + 1;
-    }
-
-    bool is_inspected(int i) {
-        return inspect[i] <= threshold;
     }
 
     void single_lock(int i) {
@@ -224,7 +202,6 @@ int main(int argc, char* argv[]) {
 
     PGrid grid(n_rows, n_cols, n_particles);
     PManager pmanager(n_particles);
-    log("n_rows: %d, row_size: %lf, radius: %d, size: %d", n_rows, row_size, radius, square_size);
 
     for (int step = 0; step < n_steps; step++) {
         // Translate and organise particles to columns
@@ -244,9 +221,8 @@ int main(int argc, char* argv[]) {
         while (had_unresolved) {
             had_unresolved = false;
 
-            // Resolve collisions within column
             int r, c;
-            #pragma omp parallel for shared(had_unresolved, pmanager) private(r, c) collapse(2)
+            #pragma omp parallel for shared(had_unresolved, particles, pmanager) private(r, c) collapse(2)
             for (r=0; r < n_rows; r++) {
                 for (c=0; c < n_cols; c++) {
                     PCell& cell = grid.get(r, c);
@@ -266,8 +242,23 @@ int main(int argc, char* argv[]) {
                             }
                         }
 
-                        // With top cell
                         if (r > 0) {
+                            // With top left cell
+                            if (c > 0) {
+                                PCell& other_cell = grid.get(r-1, c-1);
+                                for (int j = 0; j < other_cell.size(); j++) {
+                                    int p2i = other_cell[j];
+                                    Particle& p2 = particles[p2i];
+                                    if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
+                                        pmanager.pair_lock(p1i, p2i);
+                                        resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
+                                        pmanager.pair_unlock(p1i, p2i);
+                                        had_unresolved = true;
+                                    }
+                                }
+                            }
+
+                            // With top cell
                             PCell& other_cell = grid.get(r-1, c);
                             for (int j = 0; j < other_cell.size(); j++) {
                                 int p2i = other_cell[j];
@@ -277,6 +268,21 @@ int main(int argc, char* argv[]) {
                                     resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
                                     pmanager.pair_unlock(p1i, p2i);
                                     had_unresolved = true;
+                                }
+                            }
+
+                            // With top right cell
+                            if (r > 0 && c < n_cols-1) {
+                                PCell& other_cell = grid.get(r-1, c+1);
+                                for (int j = 0; j < other_cell.size(); j++) {
+                                    int p2i = other_cell[j];
+                                    Particle& p2 = particles[p2i];
+                                    if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
+                                        pmanager.pair_lock(p1i, p2i);
+                                        resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
+                                        pmanager.pair_unlock(p1i, p2i);
+                                        had_unresolved = true;
+                                    }
                                 }
                             }
                         }
@@ -296,40 +302,9 @@ int main(int argc, char* argv[]) {
                             }
                         }
 
-                        // With top left cell
-                        if (r > 0 && c > 0) {
-                            PCell& other_cell = grid.get(r-1, c-1);
-                            for (int j = 0; j < other_cell.size(); j++) {
-                                int p2i = other_cell[j];
-                                Particle& p2 = particles[p2i];
-                                if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
-                                    pmanager.pair_lock(p1i, p2i);
-                                    resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
-                                    pmanager.pair_unlock(p1i, p2i);
-                                    had_unresolved = true;
-                                }
-                            }
-                        }
-
-                        // With top right cell
-                        if (r > 0 && c < n_cols-1) {
-                            PCell& other_cell = grid.get(r-1, c+1);
-                            for (int j = 0; j < other_cell.size(); j++) {
-                                int p2i = other_cell[j];
-                                Particle& p2 = particles[p2i];
-                                if (is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)) {
-                                    pmanager.pair_lock(p1i, p2i);
-                                    resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
-                                    pmanager.pair_unlock(p1i, p2i);
-                                    had_unresolved = true;
-                                }
-                            }
-                        }
-
                         if (is_wall_collision(p1.loc, p1.vel, square_size, radius)) {
                             pmanager.single_lock(p1i);
                             resolve_wall_collision(p1.loc, p1.vel, square_size, radius);
-                            pmanager.mark_to_reinspect(p1i);
                             pmanager.single_unlock(p1i);
                             had_unresolved = true;
                         }
