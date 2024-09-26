@@ -135,8 +135,13 @@ struct PGrid {
 
 struct PManager {
     std::vector<omp_lock_t> particle_locks;
+    std::vector<std::vector<int>> adjacency;
+    std::vector<bool> near_wall;
+    int square_size;
+    int radius;
 
-    PManager(int n_particles): particle_locks(n_particles) {
+    PManager(int n_particles, int square_size, int radius): 
+        particle_locks(n_particles), adjacency(n_particles), near_wall(n_particles), square_size(square_size), radius(radius) {
         for(auto& lock: particle_locks) {
             omp_init_lock(&lock);
         }
@@ -146,6 +151,27 @@ struct PManager {
         for(auto& lock: particle_locks) {
             omp_destroy_lock(&lock);
         }
+    }
+
+    void clear_adjacency(int pi) {
+        adjacency[pi].clear();
+    }
+
+    void check_adjacency(const Particle& p1, const Particle& p2) {
+        if (is_particle_overlap(p1.loc, p2.loc, radius)) {
+            int mi = std::min(p1.i, p2.i);
+            single_lock(mi);
+            adjacency[mi].push_back(std::max(p1.i, p2.i));
+            single_unlock(mi);
+        }
+    }
+
+    void check_near_wall(const Particle& p1) {
+        near_wall[p1.i] = is_wall_overlap(p1.loc, square_size, radius);
+    }
+
+    bool is_near_wall(int pi) {
+        return near_wall[pi];
     }
 
     void single_lock(int i) {
@@ -201,11 +227,11 @@ int main(int argc, char* argv[]) {
     double col_size = row_size;
 
     PGrid grid(n_rows, n_cols, n_particles);
-    PManager pmanager(n_particles);
+    PManager pmanager(n_particles, square_size, radius);
     std::vector<int> life(n_particles, 0);
 
     for (int step = 0; step < n_steps; step++) {
-        int minlife = 0;
+
         // Translate and organise particles to columns
         int pi;
         #pragma omp parallel for schedule(static) shared(particles, pmanager) private(pi)
@@ -213,130 +239,108 @@ int main(int argc, char* argv[]) {
             auto& p = particles[pi];
             p.loc.x += p.vel.x;
             p.loc.y += p.vel.y;
-            life[pi] = 0;
 
+            // Prep state for timestep
             int r_i = std::clamp(static_cast<int>(p.loc.y / row_size), 0, n_rows-1);
             int c_i = std::clamp(static_cast<int>(p.loc.x / col_size), 0, n_rows-1);
             grid.add(r_i, c_i, pi);
+            life[pi] = 0;
+            pmanager.check_near_wall(p);
+            pmanager.clear_adjacency(pi);
         }
 
+        int r, c;
+        #pragma omp parallel for shared(pmanager) private(r, c) collapse(2)
+        for (r=0; r < n_rows; r++) {
+            for (c=0; c < n_cols; c++) {
+                PCell& cell = grid.get(r, c);
+                for (int i = 0; i < cell.size(); i++) {
+                    int p1i = cell[i];
+                    Particle& p1 = particles[p1i];
+
+                    // Within Cell
+                    for (int j = i+1; j < cell.size(); j++) {
+                        int p2i = cell[j];
+                        Particle& p2 = particles[p2i];
+                        pmanager.check_adjacency(p1, p2);
+                    }
+
+                    if (r > 0) {
+                        // With top left cell
+                        if (c > 0) {
+                            PCell& other_cell = grid.get(r-1, c-1);
+                            for (int j = 0; j < other_cell.size(); j++) {
+                                int p2i = other_cell[j];
+                                Particle& p2 = particles[p2i];
+                                pmanager.check_adjacency(p1, p2);
+                            }
+                        }
+
+                        // With top cell
+                        PCell& other_cell = grid.get(r-1, c);
+                        for (int j = 0; j < other_cell.size(); j++) {
+                            int p2i = other_cell[j];
+                            Particle& p2 = particles[p2i];
+                            pmanager.check_adjacency(p1, p2);
+                        }
+
+                        // With top right cell
+                        if (r > 0 && c < n_cols-1) {
+                            PCell& other_cell = grid.get(r-1, c+1);
+                            for (int j = 0; j < other_cell.size(); j++) {
+                                int p2i = other_cell[j];
+                                Particle& p2 = particles[p2i];
+                                pmanager.check_adjacency(p1, p2);
+                            }
+                        }
+                    }
+
+                    // With left cell
+                    if (c > 0) {
+                        PCell& other_cell = grid.get(r, c-1);
+                        for (int j = 0; j < other_cell.size(); j++) {
+                            int p2i = other_cell[j];
+                            Particle& p2 = particles[p2i];
+                            pmanager.check_adjacency(p1, p2);
+                        }
+                    }
+                }
+            }
+        }
+
+        int minlife = 0;
         bool had_unresolved = true;
         while (had_unresolved) {
             had_unresolved = false;
+            #pragma omp parallel for shared(had_unresolved, particles, pmanager, minlife, life) private(pi)
+            for (pi = 0; pi < n_particles; pi++) {
+                Particle& p1 = particles[pi];
 
-            int r, c;
-            #pragma omp parallel for shared(had_unresolved, particles, pmanager, minlife) private(r, c) collapse(2)
-            for (r=0; r < n_rows; r++) {
-                for (c=0; c < n_cols; c++) {
-                    PCell& cell = grid.get(r, c);
-                    for (int i = 0; i < cell.size(); i++) {
-                        int p1i = cell[i];
-                        Particle& p1 = particles[p1i];
+                if (pmanager.is_near_wall(pi)) {
+                    if (
+                        life[pi] >= minlife &&
+                        is_wall_collision(p1.loc, p1.vel, square_size, radius)
+                    ) {
+                        pmanager.single_lock(pi);
+                        resolve_wall_collision(p1.loc, p1.vel, square_size, radius);
+                        pmanager.single_unlock(pi);
+                        life[pi] = minlife+1;
+                        had_unresolved = true;
+                    }
+                }
 
-                        // Within Cell
-                        for (int j = i+1; j < cell.size(); j++) {
-                            int p2i = cell[j];
-                            Particle& p2 = particles[p2i];
-                            if (
-                                (life[p1i] >= minlife || life[p2i] >= minlife) &&
-                                is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)
-                            ) {
-                                pmanager.pair_lock(p1i, p2i);
-                                resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
-                                pmanager.pair_unlock(p1i, p2i);
-                                life[p1i] = minlife+1;
-                                life[p2i] = minlife+1;
-                                had_unresolved = true;
-                            }
-                        }
-
-                        if (r > 0) {
-                            // With top left cell
-                            if (c > 0) {
-                                PCell& other_cell = grid.get(r-1, c-1);
-                                for (int j = 0; j < other_cell.size(); j++) {
-                                    int p2i = other_cell[j];
-                                    Particle& p2 = particles[p2i];
-                                    if (
-                                        (life[p1i] >= minlife || life[p2i] >= minlife) &&
-                                        is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)
-                                    ) {
-                                        pmanager.pair_lock(p1i, p2i);
-                                        resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
-                                        pmanager.pair_unlock(p1i, p2i);
-                                        life[p1i] = minlife+1;
-                                        life[p2i] = minlife+1;
-                                        had_unresolved = true;
-                                    }
-                                }
-                            }
-
-                            // With top cell
-                            PCell& other_cell = grid.get(r-1, c);
-                            for (int j = 0; j < other_cell.size(); j++) {
-                                int p2i = other_cell[j];
-                                Particle& p2 = particles[p2i];
-                                if (
-                                    (life[p1i] >= minlife || life[p2i] >= minlife) &&
-                                    is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)
-                                ) {
-                                    pmanager.pair_lock(p1i, p2i);
-                                    resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
-                                    pmanager.pair_unlock(p1i, p2i);
-                                    life[p1i] = minlife+1;
-                                    life[p2i] = minlife+1;
-                                    had_unresolved = true;
-                                }
-                            }
-
-                            // With top right cell
-                            if (r > 0 && c < n_cols-1) {
-                                PCell& other_cell = grid.get(r-1, c+1);
-                                for (int j = 0; j < other_cell.size(); j++) {
-                                    int p2i = other_cell[j];
-                                    Particle& p2 = particles[p2i];
-                                    if (
-                                        (life[p1i] >= minlife || life[p2i] >= minlife) &&
-                                        is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)
-                                    ) {
-                                        pmanager.pair_lock(p1i, p2i);
-                                        resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
-                                        pmanager.pair_unlock(p1i, p2i);
-                                        life[p1i] = minlife+1;
-                                        life[p2i] = minlife+1;
-                                        had_unresolved = true;
-                                    }
-                                }
-                            }
-                        }
-
-                        // With left cell
-                        if (c > 0) {
-                            PCell& other_cell = grid.get(r, c-1);
-                            for (int j = 0; j < other_cell.size(); j++) {
-                                int p2i = other_cell[j];
-                                Particle& p2 = particles[p2i];
-                                if (
-                                    (life[p1i] >= minlife || life[p2i] >= minlife) &&
-                                    is_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel, radius)
-                                ) {
-                                    pmanager.pair_lock(p1i, p2i);
-                                    resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
-                                    pmanager.pair_unlock(p1i, p2i);
-                                    life[p1i] = minlife+1;
-                                    life[p2i] = minlife+1;
-                                    had_unresolved = true;
-                                }
-                            }
-                        }
-
-                        if (life[p1i] >= minlife && is_wall_collision(p1.loc, p1.vel, square_size, radius)) {
-                            pmanager.single_lock(p1i);
-                            resolve_wall_collision(p1.loc, p1.vel, square_size, radius);
-                            pmanager.single_unlock(p1i);
-                            life[p1i] = minlife+1;
-                            had_unresolved = true;
-                        }
+                for (int pj: pmanager.adjacency[pi]) {
+                    Particle& p2 = particles[pj];
+                    if (
+                        (life[pi] >= minlife || life[pj] >= minlife) &&
+                        is_particle_moving_closer(p1.loc, p1.vel, p2.loc, p2.vel)
+                    ) {
+                        pmanager.pair_lock(pi, pj);
+                        resolve_particle_collision(p1.loc, p1.vel, p2.loc, p2.vel);
+                        pmanager.pair_unlock(pi, pj);
+                        life[pi] = minlife+1;
+                        life[pj] = minlife+1;
+                        had_unresolved = true;
                     }
                 }
             }
