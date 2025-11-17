@@ -7,9 +7,9 @@
 #include <unordered_map>
 #include <cstdarg>
 
+#include "sim_validator.h"
 #include "collision.h"
 #include "io.h"
-#include "sim_validator.h"
 
 #include <iostream>
 
@@ -204,16 +204,9 @@ int main(int argc, char* argv[]) {
     // Set number of threads
     omp_set_num_threads(params.param_threads);
 
-#if CHECK == 1
-    // Initialize collision checker
     SimulationValidator validator(params.param_particles, params.square_size, params.param_radius);
-    // Initialize with starting positions
     validator.initialize(particles);
-    // Uncomment the line below to enable visualization (makes program much slower)
-    // validator.enable_viz_output("test.out");
-#endif
-
-    // TODO: this is the part where you simulate particle behavior.
+    validator.enable_viz_output("positions.out");
 
     int square_size = params.square_size;
     int n_particles = params.param_particles;
@@ -346,10 +339,6 @@ int main(int argc, char* argv[]) {
             }
             minlife++;
         }
-
-        #if CHECK == 1
-            // Check final positions
-            validator.validate_step(particles);
-        #endif
+        validator.validate_step(particles);
     }
 }

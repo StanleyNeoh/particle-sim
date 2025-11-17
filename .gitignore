@@ -7,3 +7,5 @@ sim.perf
 bonus
 bonus.perf
 *.slurmlog
+
+positions.out

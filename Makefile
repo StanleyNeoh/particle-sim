@@ -1,42 +1,34 @@
 CXX := g++
 CXXFLAGS := -Wall -Wextra -Werror -pedantic -std=c++20 -fopenmp
-RELEASEFLAGS := -O3
+CPPFLAGS := -Isrc
+# RELEASEFLAGS := -O3
+RELEASEFLAGS := -g
 
-# List of source files
-SRCS := main.cc io.cc
-HEADERS := io.h collision.h sim_validator.h
+# Source layout
+SRC_DIR := src
+SRCS := $(SRC_DIR)/sim.cpp
+HEADERS := $(SRC_DIR)/io.h $(SRC_DIR)/collision.h $(SRC_DIR)/sim_validator.h
 
 # Object files
-OBJS := $(SRCS:.cc=.o)
+OBJS := $(SRCS:.cpp=.o)
 
 .PHONY: all clean
 
-all: release
+all: sim
 
-# List of executables (actual binary names)
-EXECUTABLES := sim 
-PERF_EXECUTABLES := $(EXECUTABLES:%=%.perf)
+# Build rules
+$(SRC_DIR)/%.o: $(SRC_DIR)/%.cpp $(HEADERS)
+	$(CXX) $(CXXFLAGS) $(CPPFLAGS) $(RELEASEFLAGS) -c $< -o $@
 
-TARGETS := $(EXECUTABLES) 
-PERF_TARGETS := $(PERF_EXECUTABLES)
+sim: $(OBJS) $(VALIDATOR_OBJ)
+	$(CXX) $(CXXFLAGS) $(RELEASEFLAGS) -o $@ $^
 
-release: $(TARGETS) $(PERF_TARGETS)
+# Build validator static library (optional)
+$(VALIDATOR_OBJ): $(VALIDATOR_SRC) $(SRC_DIR)/sim_validator.h $(HEADERS)
+	$(CXX) $(CXXFLAGS) $(CPPFLAGS) $(RELEASEFLAGS) -c $< -o $@
 
-# How to compile .o and .o.perf object files
-%.o: %.cc $(HEADERS)
-	$(CXX) $(CXXFLAGS) -DCHECK=1 $(RELEASEFLAGS) -c $< -o $@
-%.o.perf: %.cc $(HEADERS)
-	$(CXX) $(CXXFLAGS) -DCHECK=0 $(RELEASEFLAGS) -c $< -o $@
-
-# How to compile non-perf and perf executables
-$(EXECUTABLES): %: %.o io.o sim_validator.a
-	$(CXX) $(CXXFLAGS) -DCHECK=1 $(RELEASEFLAGS) -o $@ $^
-$(PERF_EXECUTABLES): %.perf: %.o.perf io.o
-	$(CXX) $(CXXFLAGS) -DCHECK=0 $(RELEASEFLAGS) -o $@ $^
-
-bonus: sim.o sim.o.perf io.o sim_validator.a
-	$(CXX) $(CXXFLAGS) -DCHECK=1 $(RELEASEFLAGS) -o bonus sim.o io.o sim_validator.a
-	$(CXX) $(CXXFLAGS) -DCHECK=0 $(RELEASEFLAGS) -o bonus.perf sim.o.perf io.o
+$(VALIDATOR_LIB): $(VALIDATOR_OBJ)
+	ar rcs $@ $^
 
 clean:
-	$(RM) *.o *.o.perf $(EXECUTABLES) $(PERF_EXECUTABLES) bonus bonus.perf
+	$(RM) $(OBJS) $(VALIDATOR_OBJ) $(VALIDATOR_LIB) sim

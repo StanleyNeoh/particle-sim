@@ -1,15 +1,94 @@
-#include "io.h"
-
-/*
-
-    WARNING  - do not change this file!
-
-*/
-
+#pragma once
+#include "collision.h"
 #include <iomanip>
 #include <iostream>
 #include <iterator>
 #include <sstream>
+#include <fstream>
+#include <string>
+#include <vector>
+
+/*
+Parameters from input file.
+*/
+struct Params {
+    int param_threads;
+    int square_size;
+    int param_particles;
+    int param_radius;
+    int param_steps;
+};
+
+/*
+Simple tuple type.
+*/
+struct Vec2 {
+    double x;
+    double y;
+};
+
+/*
+Structure to store the information of a particle.
+* i – the index of the particle from 0 to N − 1
+* x – intial position of particle index i on x axis
+* y – intial position of particle index i on y axis
+* vx – initial velocity on the x axis of particle i
+* vy – initial velocity on the y axis of particle i
+*/
+struct Particle {
+    int i;
+    Vec2 loc;
+    Vec2 vel;
+};
+
+
+int read_particles(std::ifstream &input_file, std::string &line, std::vector<Particle> &particles,
+                   int param_particles) {
+    for (int i = 0; i < param_particles; i++) {
+        std::getline(input_file, line);
+        if (input_file.fail()) {
+            std::cerr << "Input file failure. Aborting..." << std::endl;
+            return -1;
+        }
+
+        // 5 columns since we have 5 attributes for each particle
+        // Each integer (can have a sign) is separated by a space
+        std::istringstream iss(line);
+        std::vector<std::string> tokens{std::istream_iterator<std::string>{iss}, std::istream_iterator<std::string>{}};
+        if (tokens.size() != 5) {
+            std::cerr << "Invalid number of columns in particle data. Aborting..." << std::endl;
+            return -1;
+        }
+
+        try {
+            particles[i].i = std::stoi(tokens[0]);
+            particles[i].loc.x = std::stod(tokens[1]);
+            particles[i].loc.y = std::stod(tokens[2]);
+            particles[i].vel.x = std::stod(tokens[3]);
+            particles[i].vel.y = std::stod(tokens[4]);
+        } catch (const std::exception &e) {
+            // What exception is this, print it
+            std::cerr << "Encountered exception with message " << e.what()
+                      << " while reading particle data. Aborting..." << std::endl;
+            return -1;
+        }
+    }
+    return 0;
+}
+
+int read_param(std::ifstream &input_file, std::string &line, int &param) {
+    std::getline(input_file, line);
+    if (input_file.fail()) {
+        return -1;
+    }
+
+    try {
+        param = std::stoi(line);
+    } catch (const std::exception &e) {
+        return -1;
+    }
+    return 0;
+}
 
 void read_args(int argc, char *argv[], Params &params, std::vector<Particle> &particles) {
     int param_threads{};
@@ -96,54 +175,6 @@ void read_args(int argc, char *argv[], Params &params, std::vector<Particle> &pa
     std::cout << "Square size: " << square_size << std::endl;
     std::cout << "Radius: " << param_radius << std::endl;
     std::cout << "Number of steps: " << param_steps << std::endl;
-}
-
-int read_particles(std::ifstream &input_file, std::string &line, std::vector<Particle> &particles,
-                   int param_particles) {
-    for (int i = 0; i < param_particles; i++) {
-        std::getline(input_file, line);
-        if (input_file.fail()) {
-            std::cerr << "Input file failure. Aborting..." << std::endl;
-            return -1;
-        }
-
-        // 5 columns since we have 5 attributes for each particle
-        // Each integer (can have a sign) is separated by a space
-        std::istringstream iss(line);
-        std::vector<std::string> tokens{std::istream_iterator<std::string>{iss}, std::istream_iterator<std::string>{}};
-        if (tokens.size() != 5) {
-            std::cerr << "Invalid number of columns in particle data. Aborting..." << std::endl;
-            return -1;
-        }
-
-        try {
-            particles[i].i = std::stoi(tokens[0]);
-            particles[i].loc.x = std::stod(tokens[1]);
-            particles[i].loc.y = std::stod(tokens[2]);
-            particles[i].vel.x = std::stod(tokens[3]);
-            particles[i].vel.y = std::stod(tokens[4]);
-        } catch (const std::exception &e) {
-            // What exception is this, print it
-            std::cerr << "Encountered exception with message " << e.what()
-                      << " while reading particle data. Aborting..." << std::endl;
-            return -1;
-        }
-    }
-    return 0;
-}
-
-int read_param(std::ifstream &input_file, std::string &line, int &param) {
-    std::getline(input_file, line);
-    if (input_file.fail()) {
-        return -1;
-    }
-
-    try {
-        param = std::stoi(line);
-    } catch (const std::exception &e) {
-        return -1;
-    }
-    return 0;
 }
 
 /*
