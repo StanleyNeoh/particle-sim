@@ -8,14 +8,16 @@ Particle Sim is a simple particle simulation program that demonstrates basic phy
 
 ## 1k particles 
 
-![](blob/long_random70.mp4)
+https://github.com/user-attachments/assets/2637bd90-df8a-4358-89cd-982913a95843
 
 ## 10k particles high density
 
-![](blob/10k_density_0.7.mp4)
+https://github.com/user-attachments/assets/88a4943f-07dd-41a1-ab94-89f137292c6a
+
 
 ## 100k particles
-![](blob/100k_density_0.8.mp4)
+
+https://github.com/user-attachments/assets/d46a998c-85eb-4312-bb5e-307a5e672665
 
 ## Input
 
